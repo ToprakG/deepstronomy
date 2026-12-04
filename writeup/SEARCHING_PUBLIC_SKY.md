@@ -93,6 +93,40 @@ thoroughly.
 
 ---
 
+## Part 1b — A coverage audit: where is there actually room?
+
+The benchmark above used one region. To decide whether any other region is worth searching,
+we ran the same test across four: propagate all 8,197 known objects with a > 20 au to the PS1
+window (2009–2014, 60 epochs), keep those brighter than r = 21.8 at some epoch and north of
+Dec = −30°, and for a sample of fifteen per region ask the Minor Planet Center how often PS1
+(F51) detected them.
+
+| Region | Detectable known objects | Median PS1 detections | Objects with zero |
+| --- | --- | --- | --- |
+| Galactic plane, \|b\| < 10° | 71 | **73** | **3 / 15** |
+| Ecliptic, \|β\| < 15° | **309** | 154 | 1 / 15 |
+| Searched region, 20 < \|b\| < 40° | 214 | 220 | 1 / 15 |
+| High galactic, \|b\| > 60° | 79 | 251 | 0 / 15 |
+
+Three conclusions follow.
+
+**The ecliptic is the best remaining catalogue-level target.** It has 45% more detectable
+objects than the region we searched and 30% lower prior coverage per object. If any sky is
+under-exploited at this depth and still searchable, it is that one.
+
+**The Galactic plane is confirmed as the gap, and confirmed as unusable.** It has the lowest
+coverage of all — a median of 73 PS1 detections, a fifth of the sample with none — but it is
+also the region where 82% of sources have an unrelated neighbour inside 3″.
+
+**High galactic latitude is finished.** A median of 251 detections per object and no
+zero-detection objects at all.
+
+The sobering arithmetic: the ecliptic holds 309 detectable objects and ~93% were already
+observed by PS1. The unexploited remainder is roughly **20 objects across the whole strip**,
+and they are by construction the faint, crowded, awkward ones PS1 missed.
+
+---
+
 ## Part 2 — Single transits in TESS
 
 ### The niche
