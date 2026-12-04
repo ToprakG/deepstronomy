@@ -496,3 +496,39 @@ Three independent measurements now agree:
 
 There is no version of Track A, at this depth and in this band, that produces a new object.
 The honest outputs are the calibrated null and the difference-imaging proposal for the plane.
+
+---
+
+## Orbit linker prototype
+
+The three-night linker failed because a 0.2-hour exposure pair gives a TNO's position angle
+tens of degrees of error. This drops the angle prior entirely and enumerates distance instead.
+
+**Model.** Over a multi-year baseline the apparent position is
+
+```
+r(t) = r(t0) + mu (t - t0) - (E(t) - E(t0)) / d
+```
+
+with `mu` the object's own angular velocity and `E` the Earth's heliocentric position. Given
+two detections and a trial distance `d`, `mu` is determined and the model predicts every other
+night.
+
+**Controlled test.** Synthetic field: 600 background sources per night plus 60 injected
+circular orbits at 25–90 au, 8 nights over 5 years, 2°×2°.
+
+| Distance grid | Chains | From injected seeds | From background | Correct distance |
+| --- | --- | --- | --- | --- |
+| 20 points | 3 | 3 | **0** | 1 |
+| 60 points | 9 | 3 | 6 | 3 |
+
+A coarse grid is clean but incomplete; a finer grid recovers more and admits false chains. At
+15″ tolerance and 3 confirming nights, completeness is roughly 3–10% of injected seeds. That
+is the same order as Cerati's 36% with full orbit fitting, which is the obvious next step —
+the grid is a crude substitute for solving for `d` continuously.
+
+**A bug worth recording.** The first version generated an orbit at one sky position and then
+translated the whole track to a random field position. That breaks the parallax geometry: the
+translation is not a rotation, so the east/north components of the same physical displacement
+change. Residuals were degrees, and the linker recovered nothing. The fix is to place the
+object along the actual line of sight, `P = d * n_hat`, so no translation is needed.
