@@ -1,0 +1,16 @@
+!data/run50/*.json
+*.fits
+*.gz
+*.log
+*.parquet
+*.pyc
+*.zip
+.DS_Store
+.venv/
+PLAN.md
+__pycache__/
+data/cell_*
+data/ps1_block_cell.parquet
+data/tesscut/
+docs/emails.md
+recon/

@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scipy
+astropy
+astropy-healpix
+fsspec
+aiohttp
+requests

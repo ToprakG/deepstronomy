@@ -1,0 +1,441 @@
+Title: Linking Outer Solar System Objects in Archival DECam Imaging: A
+       Multi-year Linker Tested on Held-out Known Objects, and 273
+       Multi-opposition Candidates Including Six L4 Neptune Trojans, Two
+       Retrograde Objects and Ten with a>150 au
+Authors: Cerati G.
+Table: Evidence per object
+================================================================================
+Byte-by-byte Description of file: evidence_mrt.txt
+--------------------------------------------------------------------------------
+ Bytes Format Units   Label     Explanations
+--------------------------------------------------------------------------------
+  1-  7 A7     ---     ID        Catalogue identifier
+      9 A1     ---     Tier      [ABC] Tier (1)
+ 11- 18 A8     ---     Why       ? Reason for tier C (1)
+ 20- 22 I3     ---     Nrow      My positions
+ 24- 26 I3     ---     Nimg      Of them measured or verified on the images (2)
+ 28- 30 I3     ---     Ncat      Of them catalogue positions not re-measured (2)
+ 32- 33 I2     ---     Nopp      Oppositions with my positions
+ 35- 36 I2     ---     Nopi      Oppositions with image-verified positions
+ 38- 40 I3     ---     Nn        Distinct nights
+ 42- 44 I3     ---     DEC1      DECam positions of 2012-2019 (3)
+ 46- 48 I3     ---     DEC2      DECam positions of 2020-2026 (3)
+ 50- 52 I3     ---     Oth       Positions I measured on frames of other telescopes (3)
+ 54- 56 I3     ---     Nunu      ? Exposures never used by the link on which the object was measured (4)
+     58 A1     ---     v1Ev      ? [ABCR] Evidence class of version 1 (5)
+ 60- 75 A16    ---     v1Un      ? Unused-exposure test of version 1 (5)
+     77 A1     ---     MPC       [YN] Astrometry submitted to the MPC in 2026 October
+--------------------------------------------------------------------------------
+Note (1): As in the catalogue table. img-opp = fewer than two oppositions with
+    image-verified positions; fit = the fit rejects more than 10% of the positions
+    or has rms >= 0.3 arcsec.
+Note (2): Image-verified = my own measurement on the frame (Gaia DR3 reference), a
+    forced measurement, or a position of an object all of whose positions were
+    checked on the images. Catalogue = NSC DR2 or first-pipeline positions with no
+    such statement; for objects of version 1 this undercounts the image checks
+    made then (column v1Ev).
+Note (3): DECam positions are split by calendar year, not by source catalogue. No
+    year of observation is given for any undesignated object. Positions from CFHT
+    MegaCam, Subaru HSC and other archives are given together: the telescope is
+    withheld with the positions, because the public pointing lists would narrow
+    the sky where an object can be.
+Note (4): A count of detections, not a controlled test: no control positions were
+    measured. Blank = not counted.
+Note (5): Version 1 of this paper (arXiv:2611.14330v1), 81 objects. R = listed
+    there as identified with a designated object.
+--------------------------------------------------------------------------------
+GCT0001 B           11   1  10  1  1   6  11   0   0     C                  Y
+GCT0002 A           28  19   9  7  6  20  15   3  10     A                  Y
+GCT0003 B            8   1   7  1  1   6   8   0   0     C                  Y
+GCT0004 A           27  21   6  6  6  15  12  10   5     A                  Y
+GCT0005 A           28  18  10  5  4  14  16  12   0     A inconclusive 2/2 Y
+GCT0006 A            9   4   5  3  3   8   6   1   2     B inconclusive 1/1 Y
+GCT0007 B           10   4   6  1  1   7   7   0   3     C                  Y
+GCT0008 A           24  18   6  7  7  14  12   2  10     A inconclusive 1/1 Y
+GCT0009 A           41  33   8  7  6  28  12  29   0     A pass 3/3         Y
+GCT0010 A           15  10   5  4  4  13   9   6   0     A                  Y
+GCT0011 A           14   5   9  5  5  11  12   2   0     A                  Y
+GCT0013 A           15   7   8  4  4  14  12   3   0     A inconclusive 1/1 Y
+GCT0014 A           46  25  21  8  4  22  17   5  24     A inconclusive 2/2 Y
+GCT0015 A           48  14  34 11  5  28  27   7  14     A                  Y
+GCT0016 A           13   6   7  5  4  13  10   3   0     B                  Y
+GCT0017 A           16   7   9  3  3  10  12   0   4     A                  Y
+GCT0018 A           15  10   5  6  6  14   9   6   0     A inconclusive 1/1 Y
+GCT0019 C img-opp    6   0   6  2  0   6   6   0   0     C                  Y
+GCT0020 A           24  17   7  5  4  12   7   3  14     A pass 9/9         Y
+GCT0021 C img-opp   36   0  36  6  0  17  14  22   0     A inconclusive 1/2 Y
+GCT0022 C img-opp   18   0  18  6  0  16  13   5   0     A                  Y
+GCT0023 C img-opp   12   0  12  5  0   9  11   1   0     A                  Y
+GCT0024 A           36  12  24  9  2  29  20  16   0     A pass 4/4         Y
+GCT0025 A          143  33 110  7  3  76  15 128   0     A pass 9/9         Y
+GCT0026 C img-opp   23   4  19  7  1  18  14   9   0     A inconclusive 1/1 Y
+GCT0027 C img-opp   18   0  18  4  0  15  12   6   0     A                  Y
+GCT0028 C img-opp   32   0  32  6  0  20  20  12   0     A                  Y
+GCT0030 C img-opp   27   0  27  8  0  18  19   8   0     A                  Y
+GCT0032 C img-opp   17   0  17  4  0  12  16   1   0     A                  Y
+GCT0040 C img-opp   22   0  22  2  0  13  22   0   0     A pass 3/3         Y
+GCT0041 C img-opp   36   0  36  7  0  22  35   1   0     A                  Y
+GCT0042 C img-opp   20   0  20  4  0  14  20   0   0     B pass 4/4         Y
+GCT0043 A           27  15  12  6  5  17  19   3   5     A                  Y
+GCT0044 A           40  30  10 10  9  23  10   1  29     A                  Y
+GCT0045 C img-opp   25   0  25  4  0  17  11  14   0     A                  Y
+GCT0047 A           28  23   5  5  4  20  16   1  11     A pass 21/21       N
+GCT0048 A           23  18   5  7  5  20  15   8   0     A                  N
+GCT0049 A           20  11   9  7  5  14  17   3   0     A                  N
+GCT0050 A           27  20   7  6  3  14  27   0   0     A pass 21/21       N
+GCT0051 A           59  52   7  7  6  17  51   8   0     A pass 11/11       N
+GCT0052 A           19  13   6  6  4  14  17   2   0     A pass 17/19       N
+GCT0053 A           24  18   6  7  7  17  17   7   0     A pass 4/4         N
+GCT0054 A           20  14   6  6  5  12  17   3   0     A                  N
+GCT0055 A           17  10   7  4  4  14   9   8   0     A inconclusive 1/1 N
+GCT0056 A           80  67  13  6  5  17  77   3   0     A pass 20/20       N
+GCT0057 A           45  36   9  7  6  20  40   5   0     A pass 9/9         N
+GCT0058 A           17  11   6  6  6  16  15   2   0     A                  N
+GCT0059 A           36  28   8  4  3  14  33   3   0     A pass 20/20       N
+GCT0060 A           10  10   0  2  2  10  10   0   0     B inconclusive 2/2 N
+GCT0061 A            9   9   0  2  2   7   9   0   0     C inconclusive 1/1 N
+GCT0062 A           19  19   0  6  6  11  16   3   0     A pass 4/4         N
+GCT0063 A           30  30   0  6  6  16  25   5   0     A pass 13/13       N
+GCT0064 A           25  25   0  6  6  14  23   2   0     A pass 9/9         N
+GCT0065 A           35  35   0  9  9  22  25  10   0     A pass 8/8         N
+GCT0066 A           34  34   0  4  4  11  34   0   0     A inconclusive 1/1 N
+GCT0067 A            7   7   0  2  2   6   7   0   0     C                  N
+GCT0068 A           21  21   0  5  5  11  13   0   8     A pass 10/10       N
+GCT0069 A           17  17   0  7  7  14  10   3   4     B pass 3/3         N
+GCT0070 A           10  10   0  2  2   6  10   0   0     B pass 7/7         N
+GCT0072 A           23  23   0  6  6  15  18   1   4     A pass 15/15       N
+GCT0073 A            7   7   0  2  2   7   7   0   0     B                  N
+GCT0075 A           16  16   0  2  2  14   8   0   8     A                  N
+GCT0076 C img-opp    9   0   9  4  0   9   0   9   0     C                  N
+GCT0077 A           47  47   0  9  9  22   8   4  35     A                  N
+GCT0078 A           30  30   0  5  5  19   8  11  11     A inconclusive 1/1 N
+GCT0079 A           16  16   0  4  4   7  10   1   5     B inconclusive 2/2 N
+GCT0080 B            8   8   0  1  1   7   8   0   0     C                  N
+GCT0081 A           12  12   0  4  4  11   9   3   0     B inconclusive 1/1 N
+GCT0082 A           11  11   0  5  5   9   6   5   0     B inconclusive 1/1 N
+GCT0083 A            7   7   0  2  2   7   6   1   0     C inconclusive 2/2 N
+GCT0084 A           38  38   0  7  7  27  24   0  14     B                  N
+GCT0085 A           15  15   0  5  5  12  15   0   0     A                  N
+GCT0086 A           27  27   0  2  2  17  11   0  16     A                  N
+GCT0087 A           38  38   0  5  5  18  38   0   0     C                  N
+GCT0088 A           19  19   0  3  3  17  14   5   0     B                  N
+GCT0089 B           11  11   0  1  1   9  11   0   0     C                  N
+GCT0090 B            9   9   0  1  1   7   9   0   0     C                  N
+GCT0092 A           26  26   0  6  6  18  11   1  14                        N
+GCT0094 A           24  24   0  5  5  15  10   0  14                        N
+GCT0095 A           13  13   0  2  2  13   0  13   0                        N
+GCT0096 A           28  28   0  6  6  27  16  12   0                        N
+GCT0097 A           10  10   0  6  6  10   3   7   0                        N
+GCT0098 A           44  44   0  8  8  36   5  39   0                        N
+GCT0099 C img-opp   12   6   6  5  1  12   6   6   0                        N
+GCT0100 A           17  17   0  3  3  16   0  17   0                        N
+GCT0101 B           10  10   0  1  1   8   0  10   0                        N
+GCT0102 B           10  10   0  1  1   8   0  10   0                        N
+GCT0104 A           45  45   0  6  6  28   0  38   7   2                    N
+GCT0105 B           12  12   0  1  1  12   0  12   0   4                    N
+GCT0106 B           18  18   0  1  1  16   0  18   0   3                    N
+GCT0107 A           22  22   0  4  4  18   0  22   0   5                    N
+GCT0108 B           20  20   0  1  1  17   0  20   0   4                    N
+GCT0109 A           26  26   0  6  6  23   2  24   0   3                    N
+GCT0110 B           18  18   0  1  1  12   0  18   0   3                    N
+GCT0111 A           15  15   0  4  4  11   2  13   0   2                    N
+GCT0112 A           31  31   0  4  4  23   1  30   0   2                    N
+GCT0113 A           42  42   0  5  5  36   1  41   0   2                    N
+GCT0114 A           28  28   0  2  2  24   2  26   0   3                    N
+GCT0116 A           18  18   0  3  3  15   0  18   0   3                    N
+GCT0117 A           72  72   0  7  7  46   3  69   0   3                    N
+GCT0118 A           37  37   0  5  5  28   2  35   0   5                    N
+GCT0119 A           16  16   0  4  4  14   3  13   0   2                    N
+GCT0121 B           10  10   0  1  1  10   0  10   0   2                    N
+GCT0122 A           16  16   0  2  2  16   0  16   0   2                    N
+GCT0123 B            5   5   0  1  1   4   0   5   0   3                    N
+GCT0124 A           25  25   0  8  8  21  23   1   1                        N
+GCT0125 B           12  12   0  1  1   8   0  12   0                        N
+GCT0126 A           33  33   0  2  2  21   0  33   0   3                    N
+GCT0127 A           18  18   0  2  2  18   0  18   0   2                    N
+GCT0128 A           42  42   0  6  6  27   6  36   0   4                    N
+GCT0129 A           31  31   0  6  6  28   4  27   0   2                    N
+GCT0130 A           27  27   0  6  6  20   2  25   0   3                    N
+GCT0131 A           24  24   0  3  3  23   4  20   0   2                    N
+GCT0132 B           15  15   0  1  1  13   0  15   0   2                    N
+GCT0133 A           14  14   0  2  2  13   0  14   0   3                    N
+GCT0134 A           22  22   0  4  4  17   4  18   0   1                    N
+GCT0136 A           38  38   0  4  4  25   5  31   2   6                    Y
+GCT0137 B           13  13   0  1  1  11   0  13   0   2                    N
+GCT0138 A           22  22   0  6  6  18   4  18   0   3                    N
+GCT0139 B           12  12   0  1  1  10   0  12   0   4                    N
+GCT0141 B           15  15   0  1  1  10   0  15   0   4                    N
+GCT0142 C fit       18  18   0  1  1  12   0  18   0   3                    N
+GCT0144 A           13  13   0  4  4  13   4   9   0   2                    N
+GCT0145 A           14  14   0  4  4  14   0  14   0   2                    N
+GCT0146 B            7   7   0  1  1   7   0   7   0   2                    N
+GCT0147 A           18  18   0  5  5  17   0  18   0   2                    N
+GCT0148 A           22  22   0  3  3  15   0  22   0   2                    N
+GCT0149 B            7   7   0  1  1   7   0   7   0   2                    N
+GCT0150 B           10  10   0  1  1   7   0  10   0   2                    N
+GCT0151 B           10  10   0  1  1   7   0  10   0   2                    N
+GCT0152 B            6   6   0  1  1   6   0   6   0   2                    N
+GCT0153 B            7   7   0  1  1   6   0   7   0   2                    N
+GCT0154 A           20  20   0  4  4  14   5  15   0   3                    N
+GCT0155 B            6   6   0  1  1   5   0   6   0   0                    N
+GCT0156 A           28  28   0  3  3  24   0  28   0                        N
+GCT0157 A           23  23   0  5  5  22   0  23   0                        N
+GCT0158 B           23  23   0  1  1  20   0  23   0                        N
+GCT0159 A           24  24   0  4  4  20   0  24   0                        N
+GCT0160 A           45  45   0  3  3  26   0  45   0                        N
+GCT0161 A           19  19   0  4  4  16   0  19   0                        N
+GCT0162 A           17  17   0  3  3  14   0  17   0                        N
+GCT0163 A           19  19   0  4  4  15   2  17   0                        N
+GCT0164 A           14  14   0  3  3  11   0  14   0                        N
+GCT0165 A           11  11   0  2  2  11   0  11   0                        N
+GCT0166 A           10  10   0  2  2  10   0  10   0                        N
+GCT0167 A           10  10   0  4  4  10   0  10   0                        N
+GCT0168 A           10  10   0  2  2  10   0  10   0                        N
+GCT0169 A            9   9   0  2  2   8   0   9   0                        N
+GCT0170 B            9   9   0  1  1   8   0   9   0                        N
+GCT0172 A           13  13   0  2  2   7   0  13   0                        N
+GCT0174 A           30  30   0  6  6  21   5  25   0                        N
+GCT0175 A           18  18   0  5  5  15   2  16   0                        N
+GCT0176 A           25  25   0  3  3  24   0  25   0   2                    N
+GCT0177 A           25  25   0  5  5  23   3  22   0   2                    N
+GCT0178 A           28  28   0  4  4  26   2  26   0   2                    N
+GCT0179 B           11  11   0  1  1   8   0  11   0   1                    N
+GCT0180 C fit        8   8   0  1  1   8   0   8   0   4                    N
+GCT0181 B            5   5   0  1  1   5   0   5   0   4                    N
+GCT0182 A           17  17   0  5  5  15   2  15   0                        N
+GCT0183 A           14  14   0  2  2  13   0  14   0   2                    N
+GCT0184 B            9   9   0  1  1   7   0   9   0   3                    N
+GCT0185 A           21  21   0  4  4  13   2  19   0                        N
+GCT0186 A            8   8   0  2  2   7   0   8   0                        N
+GCT0187 A            9   9   0  3  3   8   0   9   0                        N
+GCT0188 A           13  13   0  3  3  12   1  12   0                        N
+GCT0189 A           14  14   0  2  2  14   0  14   0   3                    N
+GCT0190 B           13  13   0  1  1  10   0  13   0   2                    N
+GCT0191 B           18  18   0  1  1  13   0  18   0   2                    N
+GCT0192 B            9   9   0  1  1   9   9   0   0   2                    N
+GCT0195 B           15  15   0  1  1   6  15   0   0   4                    N
+GCT0196 B            7   7   0  1  1   5   7   0   0   5                    N
+GCT0197 B            9   9   0  1  1   5   9   0   0   4                    N
+GCT0199 A           26  26   0  4  4  23   3  23   0                        N
+GCT0200 A           22  22   0  4  4  19   0  22   0                        N
+GCT0201 A           19  19   0  4  4  17   0  19   0                        N
+GCT0202 C fit       16  16   0  5  5  16   1  15   0                        N
+GCT0203 C fit       17  17   0  3  3  15   0  17   0                        N
+GCT0204 A           19  19   0  2  2  15   0  19   0                        N
+GCT0205 A           14  14   0  4  4  12   0  14   0                        N
+GCT0207 A           11  11   0  2  2  11   0  11   0                        N
+GCT0208 A           15  15   0  3  3  11   0  15   0                        N
+GCT0209 A           18  18   0  2  2  16   0  18   0                        N
+GCT0210 A           14  14   0  3  3  11   1  13   0                        N
+GCT0211 A           12  12   0  2  2  11   0  12   0                        N
+GCT0213 A           12  12   0  4  4  10   2  10   0                        N
+GCT0214 A            7   7   0  2  2   7   0   7   0                        N
+GCT0215 A            8   8   0  2  2   7   0   8   0                        N
+GCT0216 A           16  16   0  2  2  14   0  16   0                        N
+GCT0217 A           13  13   0  4  4  11   0  13   0                        N
+GCT0218 A           13  13   0  2  2   7   0  13   0                        N
+GCT0219 A           22  22   0  2  2  16   0  22   0   4                    N
+GCT0220 B           11  11   0  1  1   9   0  11   0   4                    N
+GCT0221 B            9   9   0  1  1   7   0   9   0   4                    N
+GCT0222 B            9   9   0  1  1   7   0   6   3   2                    N
+GCT0223 B           11  11   0  1  1   5  11   0   0   3                    N
+GCT0224 A           14  14   0  4  4  13   0  14   0                        N
+GCT0225 A           12  12   0  3  3  10   0  12   0                        N
+GCT0226 A           17  17   0  3  3  16   0  17   0                        N
+GCT0227 A           15  15   0  4  4  13   0  15   0                        N
+GCT0229 A           11  11   0  4  4  11  11   0   0                        N
+GCT0230 A           10  10   0  2  2  10   0  10   0                        N
+GCT0231 A           16  16   0  4  4  10  16   0   0                        N
+GCT0232 A           15  15   0  4  4  10  15   0   0                        N
+GCT0233 A           17  17   0  6  6  12  11   6   0                        N
+GCT0234 A            9   9   0  2  2   9   0   9   0                        N
+GCT0236 A           11  11   0  2  2  10   0  11   0                        N
+GCT0237 A            8   8   0  2  2   8   0   8   0                        N
+GCT0238 A           19  19   0  2  2   8   0  19   0                        N
+GCT0239 C img-opp   13   3  10  4  1   7   0   0  13                        N
+GCT0240 A           11  11   0  3  3   7  11   0   0                        N
+GCT0241 A           10  10   0  4  4   8   8   2   0                        N
+GCT0242 A            9   9   0  3  3   8   9   0   0                        N
+GCT0243 A            8   8   0  4  4   6   8   0   0                        N
+GCT0244 A            9   9   0  3  3   9   9   0   0                        N
+GCT0245 A           10  10   0  5  5  10  10   0   0                        N
+GCT0246 C img-opp   12   3   9  3  1   5   0   0  12                        N
+GCT0247 A           13  13   0  4  4  13  13   0   0                        N
+GCT0248 A           18  18   0  6  6  15  15   3   0                        N
+GCT0249 A            8   8   0  3  3   7   8   0   0                        N
+GCT0250 A            9   9   0  4  4   9   9   0   0                        N
+GCT0251 A            9   9   0  4  4   9   9   0   0                        N
+GCT0252 A           15  15   0  5  5  13  15   0   0                        N
+GCT0253 A           20  20   0  7  7  19   8  12   0                        N
+GCT0254 A            8   8   0  4  4   7   8   0   0                        N
+GCT0255 A            7   7   0  3  3   7   7   0   0                        N
+GCT0256 A           11  11   0  5  5  11  11   0   0                        N
+GCT0257 A           23  23   0  8  8  23  14   9   0                        N
+GCT0258 A            8   8   0  3  3   7   8   0   0                        N
+GCT0259 A           12  12   0  3  3  11  10   0   2                        N
+GCT0260 A            9   9   0  6  6   9   9   0   0                        N
+GCT0261 A            8   8   0  4  4   8   8   0   0                        N
+GCT0262 A           23  23   0  8  8  23  10  13   0                        N
+GCT0263 A           14  14   0  3  3   9  14   0   0                        N
+GCT0264 A            8   8   0  3  3   8   8   0   0                        N
+GCT0265 A            7   7   0  5  5   7   7   0   0                        N
+GCT0266 A            7   7   0  2  2   7   7   0   0                        N
+GCT0267 A            8   8   0  4  4   8   8   0   0                        N
+GCT0268 A            9   9   0  4  4   7   9   0   0                        N
+GCT0269 A            9   9   0  5  5   9   9   0   0                        N
+GCT0270 A           15  15   0  4  4  10   7   0   8                        N
+GCT0271 A            7   7   0  3  3   6   7   0   0                        N
+GCT0272 A            7   7   0  3  3   7   7   0   0                        N
+GCT0273 A           11  11   0  3  3   7  11   0   0                        N
+GCT0274 A           13  13   0  3  3   9  10   0   3                        N
+GCT0275 A           12  12   0  4  4  12  12   0   0                        N
+GCT0276 A           22  22   0  6  6  14  11   2   9                        N
+GCT0277 A            7   7   0  3  3   7   7   0   0                        N
+GCT0278 A            7   7   0  4  4   7   7   0   0                        N
+GCT0279 A           13  13   0  4  4  10   7   0   6                        N
+GCT0280 A           25  25   0  5  5  16  16   9   0                        N
+GCT0281 A           26  26   0  5  5  11  22   4   0                        N
+GCT0282 C img-opp   15   5  10  3  1   6   0   0  15                        N
+GCT0283 C img-opp   14   6   8  3  1   5   0   0  14                        N
+GCT0284 C img-opp   13   5   8  3  1   6   0   0  13                        N
+GCT0285 A           22  22   0  9  9  11   5  10   7                        N
+GCT0286 C img-opp   13   0  13  5  0  13  13   0   0                        N
+GCT0287 C img-opp   12   0  12  4  0  12   6   6   0                        N
+GCT0288 C img-opp    9   0   9  3  0   9   9   0   0                        N
+GCT0289 A           16   6  10  7  4  15  10   6   0                        N
+GCT0290 C img-opp    8   0   8  4  0   8   8   0   0                        N
+GCT0291 C img-opp    9   0   9  4  0   8   9   0   0                        N
+GCT0292 C img-opp    8   0   8  4  0   7   8   0   0                        N
+GCT0293 C img-opp    8   0   8  5  0   8   8   0   0                        N
+GCT0294 C img-opp    9   0   9  4  0   8   9   0   0                        N
+GCT0295 C img-opp    7   0   7  4  0   7   7   0   0                        N
+GCT0296 C img-opp   15   0  15  5  0  14  15   0   0                        N
+GCT0297 C img-opp   13   0  13  4  0  13  13   0   0                        N
+GCT0298 C img-opp    8   0   8  3  0   6   8   0   0                        N
+GCT0299 C img-opp   10   0  10  3  0   8  10   0   0                        N
+GCT0300 C img-opp   11   0  11  3  0  10  11   0   0                        N
+GCT0301 C img-opp   16   0  16  3  0   7  16   0   0                        N
+GCT0302 C img-opp    9   0   9  4  0   8   9   0   0                        N
+GCT0303 C img-opp   10   0  10  4  0  10  10   0   0                        N
+GCT0304 C img-opp    8   0   8  3  0   6   8   0   0                        N
+GCT0305 C img-opp    6   0   6  3  0   6   6   0   0                        N
+GCT0306 C img-opp    7   0   7  3  0   6   7   0   0                        N
+GCT0307 C img-opp    6   0   6  3  0   6   6   0   0                        N
+GCT0308 C img-opp    7   0   7  3  0   6   7   0   0                        N
+GCT0309 C img-opp    8   0   8  2  0   7   8   0   0                        N
+GCT0310 C img-opp    6   0   6  3  0   6   6   0   0                        N
+GCT0311 C img-opp   12   6   6  3  1   8   1   5   6                        N
+GCT0312 C img-opp   10   0  10  2  0  10  10   0   0                        N
+GCT0313 C img-opp    7   0   7  4  0   7   7   0   0                        N
+GCT0314 A           18  18   0  3  3  13   0  18   0                        N
+GCT0315 A           20  20   0  2  2   8   0   0  20                        N
+GCT0316 A           17  17   0  2  2   7   0   0  17                        N
+GCT0317 A           25  25   0  2  2   9   0   0  25                        N
+GCT0318 A           17  17   0  2  2   8   0   0  17                        N
+GCT0319 A            9   9   0  5  5   9   5   4   0                        N
+GCT0320 A           15  15   0  6  6  15   9   6   0                        N
+GCT0321 A           12  12   0  5  5  10  11   1   0                        N
+GCT0322 A           11  11   0  6  6  10   1  10   0                        N
+GCT0323 A           18  18   0  2  2  11   0  18   0                        N
+GCT0324 A            9   9   0  3  3   9   0   9   0                        N
+GCT0325 A           24  24   0  7  7  23   4  20   0                        N
+GCT0326 A           16  16   0  5  5  15   0  16   0                        N
+GCT0327 A           16  16   0  5  5  12   4  12   0                        N
+GCT0328 A           17  17   0  4  4  16   0  17   0                        N
+GCT0329 A            9   9   0  6  6   9   1   8   0                        N
+GCT0330 A           11  11   0  4  4  10   4   7   0                        N
+GCT0331 A           11  11   0  5  5  11   2   9   0                        N
+GCT0332 A           19  19   0  5  5  16   3  16   0                        N
+GCT0333 A           15  15   0  6  6  14   5  10   0                        N
+GCT0334 A           15  15   0  8  8  12   7   8   0                        N
+GCT0335 A           16  16   0  7  7  12   7   9   0                        N
+GCT0336 A           13  13   0  4  4  12   4   9   0                        N
+GCT0337 A           13  13   0  6  6  11   0  13   0                        N
+GCT0338 A           15  15   0  6  6  13   3  12   0                        N
+GCT0339 A           14  14   0  6  6  11   6   8   0                        N
+GCT0340 A           21  21   0  8  8  17   9  12   0                        N
+GCT0341 A           17  17   0  4  4  15   7  10   0                        N
+GCT0342 A           16  16   0  7  7  13   8   8   0                        N
+GCT0343 A           17  17   0  6  6  12  10   7   0                        N
+GCT0344 A           14  14   0  4  4  12   3  11   0                        N
+GCT0345 A           11  11   0  4  4   9   3   8   0                        N
+GCT0346 A           17  17   0  6  6  14   0  14   3                        N
+GCT0347 A            6   6   0  5  5   6   0   6   0                        N
+GCT0348 A           19  19   0  4  4  15   0  19   0                        N
+GCT0349 A            9   9   0  3  3   8   1   8   0                        N
+GCT0350 A           13  13   0  6  6  13   0  13   0                        N
+GCT0351 A           16  16   0  5  5  15   0  16   0                        N
+GCT0352 A           12  12   0  5  5  12   2  10   0                        N
+GCT0353 A           11  11   0  5  5  11   2   9   0                        N
+GCT0354 A           11  11   0  2  2   9   0  11   0                        N
+GCT0355 A           21  21   0  2  2  13   0   7  14                        N
+GCT0356 A           25  25   0  4  4  10   0  15  10                        N
+GCT0357 A           15  15   0  4  4  15   0   8   7                        N
+GCT0358 A           21  21   0  4  4  20   0  15   6                        N
+GCT0359 A           11  11   0  4  4  10   0   9   2                        N
+GCT0360 A           23  23   0  5  5  22   0  14   9                        N
+GCT0361 A           13  13   0  5  5  13   2  11   0                        N
+GCT0362 A           17  17   0  2  2  12   0  17   0                        N
+GCT0363 A            9   9   0  2  2   9   0   9   0                        N
+GCT0364 A           13  13   0  5  5  13   0  13   0                        N
+GCT0365 A           14  14   0  6  6  11   1   9   4                        N
+GCT0366 A           20  20   0  6  6  15   1  11   8                        N
+GCT0367 A           21  21   0  3  3  20   0  21   0                        N
+GCT0368 A           14  14   0  5  5  14   0  14   0                        N
+GCT0369 A           18  18   0  4  4  18   0  18   0                        N
+GCT0370 A           17  17   0  7  7  14   7  10   0                        N
+GCT0371 A           10  10   0  3  3  10   0  10   0                        N
+GCT0372 A           13  13   0  2  2  11   0  13   0                        N
+GCT0373 A           13  13   0  4  4  12   0  11   2                        N
+GCT0374 A           17  17   0  5  5  17   5  12   0                        N
+GCT0375 A           12  12   0  2  2  12   0  12   0                        N
+GCT0376 A            7   7   0  2  2   7   0   7   0                        N
+GCT0377 A            8   8   0  4  4   8   0   8   0                        N
+GCT0378 A            9   9   0  3  3   9   0   9   0                        N
+GCT0379 A           10  10   0  3  3  10   0  10   0                        N
+GCT0380 A           10  10   0  3  3  10   0  10   0                        N
+GCT0381 A           15  15   0  4  4  13   0  15   0                        N
+GCT0384 A           13  13   0  2  2  12   0  13   0                        N
+GCT0385 A           15  15   0  3  3  12   0  10   5                        N
+GCT0386 A            8   8   0  2  2   8   0   8   0                        N
+GCT0387 A            9   9   0  3  3   9   0   9   0                        N
+GCT0388 A            8   8   0  2  2   6   0   8   0                        N
+GCT0389 A           26  26   0  5  5  13   0  12  14                        N
+GCT0390 A           12  12   0  6  6   8   6   0   6                        N
+GCT0391 A            8   8   0  4  4   6   1   4   3                        N
+GCT0392 A           12  12   0  5  5   9   0   8   4                        N
+GCT0393 A           23  23   0  6  6  16   2  16   5                        N
+GCT0394 A           29  29   0  3  3  21   4  25   0                        N
+GCT0395 A            9   9   0  2  2   9   0   9   0                        N
+GCT0396 A           15  15   0  5  5   9   0  10   5                        N
+GCT0398 A            8   8   0  2  2   6   0   0   8                        N
+GCT0012 B            7   2   5  1  1   6   7   0   0     R inconclusive 1/1 Y
+GCT0046 C img-opp   20   0  20  4  0  14  20   0   0     R                  Y
+GCT0071 A           10  10   0  4  4   9   9   1   0     R                  N
+GCT0074 A           10  10   0  3  3  10   8   2   0     R inconclusive 2/2 N
+GCT0093 A           14  14   0  5  5  11  14   0   0                        N
+GCT0103 B           11  11   0  1  1   5   0  11   0                        N
+GCT0115 A           29  29   0  2  2  18   0  29   0   3                    N
+GCT0120 B            8   8   0  1  1   8   0   8   0   4                    N
+GCT0135 A           71  71   0  5  5  31   1  70   0   5                    N
+GCT0140 A           31  31   0  9  9  29   9  22   0   4                    N
+GCT0143 B            9   9   0  1  1   9   0   9   0   4                    N
+GCT0171 A            9   9   0  2  2   8   0   9   0                        N
+GCT0173 A           38  38   0  3  3  33   1  37   0                        N
+GCT0193 B            8   8   0  1  1   7   8   0   0   4                    N
+GCT0194 B            6   6   0  1  1   6   6   0   0   2                    N
+GCT0198 A           34  34   0  8  8  28   7  27   0                        N
+GCT0206 A           12  12   0  3  3  11   0  12   0                        N
+GCT0212 A           10  10   0  4  4  10   0  10   0                        N
+GCT0228 A           15  15   0  4  4  13  15   0   0                        N
+GCT0235 A           11  11   0  4  4   9   7   4   0                        N
+GCT0400 B           10  10   0  1  1   6  10   0   0                        N
+GCT0401 B            4   4   0  1  1   4   4   0   0                        N
+GCT0402 B            8   8   0  1  1   6   8   0   0                        N
+GCT0403 B            5   5   0  1  1   4   5   0   0                        N
+GCT0404 B            5   5   0  1  1   4   5   0   0                        N
+GCT0405 B            6   6   0  1  1   4   6   0   0                        N
+GCT0406 B            5   5   0  1  1   4   5   0   0                        N
+GCT0407 B            5   5   0  1  1   4   5   0   0                        N
+GCT0408 B            5   5   0  1  1   4   5   0   0                        N
+GCP0032 B           23  23   0  1  1   6  23   0   0                        N
