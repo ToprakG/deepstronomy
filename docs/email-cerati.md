@@ -1,50 +1,49 @@
 # Email to Gioele Cerati
 
-**To:** the corresponding address on arXiv:2611.14330 (check the PDF's first page; the
-arXiv listing hides it)
-**Subject:** Independent verification of a few Tier A candidates — request for positions
+**To:** gioele@cerati.org
+**Subject:** Asking for a few candidate positions (to check independently)
 
 ---
 
-Dear Dr. Cerati,
+Hi Gioele,
 
-I am an independent researcher working on archival searches for outer Solar System objects.
-I read your paper on linking DECam archival imaging and spent some time with the
-machine-readable catalogue: 291 new candidates, 275 in Tier A, median fit rms 0.087″, with the
-six L4 Neptune Trojans, two retrograde objects and ten with a > 150 au all present as
-described.
+I've been doing archival TNO searches too — mostly from the PS1 detection catalogue — and
+I read your DECam linking paper closely. The catalogue is unusually well documented: 291 new
+candidates, 275 in Tier A, and the retrograde pair and the a > 150 au objects all sitting
+where you said they'd be. It made your numbers easy to check, which I appreciated.
 
-The paper says positions of the undesignated candidates are available on request, in
-confidence. I would like to ask for a small subset — five to ten objects — chosen to be the
-most useful for an independent check: ideally the retrograde candidates and one or two of the
-a > 150 au objects, where an astrometric error would matter most.
+The paper says positions are available on request. Could I ask for a handful — the two
+retrograde ones, plus two or three of the a > 150 au objects? Those are the ones where an
+independent look would actually tell us something.
 
-What I would do with them: re-measure the astrometry independently in public DECam and PS1
-images, refit the orbit, and report whether I reproduce your residuals. I would not publish
-the positions, would not submit anything to the MPC without your agreement, and would cite the
-catalogue as the source of the objects. You are the discoverer of anything in it; my interest
-is only whether an independent pipeline confirms it.
+What I'd do is boring but useful: re-measure the astrometry in public DECam and PS1 images,
+refit the orbits, and tell you whether I get your residuals back or not. I wouldn't publish
+the positions or send anything to the MPC without asking you first. You found them; I just
+want to know whether my pipeline sees the same thing you do.
 
-If useful, I am glad to share my own method and code in return. It is a catalogue-level
-linker with an injection–recovery calibration, and it produced a published null result on the
-PS1 detection catalogue earlier this week.
+I'd rather start small and actually finish than take the whole catalogue and disappear. If the
+first pass is useful I'm happy to keep going.
 
-Thank you for making the catalogue machine-readable — it made the audit possible in the first
-place.
+And if it's any use, I'm glad to share my own code — a catalogue linker with an
+injection–recovery calibration, plus a null result on PS1 that came out this week. It's not
+fancy but it's honest about its own sensitivity.
 
-Best regards,
+Thanks either way. If the answer is no, no hard feelings — the paper gave me plenty to work
+with.
+
 [Name]
-[Independent researcher]
-[Email / Signal]
+[repo link, if published]
 
 ---
 
 ## Notes before sending
 
-- Get the actual address from the PDF; arXiv does not show it.
-- If you get positions, verify with the same discipline as everything else: re-measure in the
-  public images, refit independently, and compare residuals rather than confirming by eye.
-- Do not submit to the MPC without discussing credit first — their astrometry is already
-  there for 38 objects, and the earliest-observation rule means the designation is theirs.
-- The value to you is a co-authored verification note, not a discovery claim. Be clear about
-  that up front so there is no surprise later.
+- Send from a personal address with the repo in the signature. He's independent too, so
+  "another person doing this at home" is the right register — not institutional.
+- If he offers the whole catalogue, take it in batches and report each one. Don't promise a
+  timeline you can't hold.
+- If positions arrive, verify blind: re-measure and refit independently, then compare. Don't
+  look at his numbers first and confirm them; that's how five mistakes happened on this
+  project.
+- Don't submit to the MPC without agreeing credit first. His astrometry is already lodged for
+  38 objects, and the earliest-observation rule makes him the discoverer.
