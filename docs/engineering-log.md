@@ -532,3 +532,26 @@ translated the whole track to a random field position. That breaks the parallax 
 translation is not a rotation, so the east/north components of the same physical displacement
 change. Residuals were degrees, and the linker recovered nothing. The fix is to place the
 object along the actual line of sight, `P = d * n_hat`, so no translation is needed.
+
+### Orbit-fit integration: partial
+
+The standalone fit works. Fitting injected orbits from their own positions, starting at the
+true distance:
+
+| Result | Value |
+| --- | --- |
+| Orbits recovered with rms < 1″ | 8 / 12 |
+| Best residuals | 0.08″ |
+| Worst | 7.2″ (nearest objects, d ≈ 28 au) |
+
+Wiring it into the linker as a hard veto does not yet work. With three confirming nights and
+a 15″ tolerance the grid produces almost no chains (1 background chain in the test field), and
+the fit veto rejects that one. Raising the veto to 60″ still leaves zero. So the complete
+chain — grid → collect observations → fit → accept — is not validated.
+
+Two likely causes, neither diagnosed: the propagation step (6 days) is too coarse for the
+nearest objects, and the matched observations fed to the fit include mis-associated points
+that the fit cannot absorb.
+
+Status: the fit is usable, the integration is not. Next session should fix the tolerance and
+the fit's initial guess before any real-cell run.

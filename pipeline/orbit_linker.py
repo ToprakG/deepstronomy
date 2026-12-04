@@ -79,8 +79,9 @@ def unit(ra_deg, dec_deg):
     return np.stack([np.cos(dec) * np.cos(ra), np.cos(dec) * np.sin(ra), np.sin(dec)], axis=-1)
 
 
-def link(field, seeds, d_grid, tol_arcsec=10.0, min_match=2):
+def link(field, seeds, d_grid, tol_arcsec=10.0, min_match=2, fit_rms=None):
     from scipy.spatial import cKDTree
+    from orbit_fit import fit_orbit
     nights = np.sort(field.night.unique())
     by_night = {n: g for n, g in field.groupby("night")}
     trees = {n: cKDTree(unit(g.ra.values, g.dec.values)) for n, g in by_night.items()}
@@ -93,13 +94,15 @@ def link(field, seeds, d_grid, tol_arcsec=10.0, min_match=2):
                 continue
             g1 = by_night[t1]; dt = t1 - t0
             rx, ry = reflex_offset(e0, earth_heliocentric(t1), 1.0, ra0, dec0)
-            # per candidate and distance: mu = (delta - reflex/d) / dt
             dra = (g1.ra.values - ra0) * np.cos(np.radians(dec0))
             ddec = g1.dec.values - dec0
             for d in d_grid:
                 mu_x = (dra - rx / d) / dt
                 mu_y = (ddec - ry / d) / dt
                 match = np.zeros(len(g1), int)
+                obs_t = [[t0] * len(g1), [ra0] * len(g1), [dec0] * len(g1)]
+                obs = [[(t0, ra0, dec0)] for _ in range(len(g1))]
+                obs[0][0:0] = []
                 for t2 in nights:
                     if t2 in (t0, t1):
                         continue
@@ -107,11 +110,31 @@ def link(field, seeds, d_grid, tol_arcsec=10.0, min_match=2):
                     rx2, ry2 = reflex_offset(e0, earth_heliocentric(t2), 1.0, ra0, dec0)
                     pr = ra0 + (mu_x * dk + rx2 / d) / np.cos(np.radians(dec0))
                     pd_ = dec0 + (mu_y * dk + ry2 / d)
-                    dist, _ = trees[t2].query(unit(pr, pd_))
-                    match += (dist < thr)
-                for i in np.nonzero(match >= min_match)[0]:
-                    out.append(dict(obj0=obj0, d=d, match=int(match[i]), ra=ra0, dec=dec0))
+                    dist, idx = trees[t2].query(unit(pr, pd_))
+                    hit = dist < thr
+                    match += hit
+                    g2 = by_night[t2]
+                    for k in np.nonzero(hit)[0]:
+                        obs[k].append((t2, float(g2.ra.values[idx[k]]), float(g2.dec.values[idx[k]])))
+                for i in np.nonzero(match >= max(min_match, 3))[0]:
+                    o = [(t1, float(g1.ra.values[i]), float(g1.dec.values[i]))] + obs[i]
+                    o = sorted({round(t, 3): (t, a, b) for t, a, b in o}.values())
+                    rms = None
+                    if fit_rms is not None and len(o) >= 3:
+                        ts = [x[0] for x in o]; ras = [x[1] for x in o]; decs = [x[2] for x in o]
+                        r = fit_orbit(t0, ts, ras, decs, d, ra0, dec0,
+                                      float(g1.ra.values[i]), float(g1.dec.values[i]), t1)
+                        rms = r["rms"] if r else 999.0
+                        if rms > fit_rms:
+                            continue
+                    out.append(dict(obj0=obj0, d=d, match=int(match[i]), ra=ra0, dec=dec0,
+                                    rms=rms, n_nights=len(o)))
     return pd.DataFrame(out)
+
+
+def unit(ra_deg, dec_deg):
+    ra, dec = np.radians(ra_deg), np.radians(dec_deg)
+    return np.stack([np.cos(dec) * np.cos(ra), np.cos(dec) * np.sin(ra), np.sin(dec)], axis=-1)
 
 
 def main() -> None:
@@ -121,6 +144,7 @@ def main() -> None:
     ap.add_argument("--seeds", type=int, default=40)
     ap.add_argument("--tol", type=float, default=10.0)
     ap.add_argument("--min-match", type=int, default=2)
+    ap.add_argument("--fit-rms", type=float, default=None)
     args = ap.parse_args()
 
     rng = np.random.default_rng(3)
@@ -138,7 +162,7 @@ def main() -> None:
     import os as _os
     n_g = int(_os.environ.get("DGRID", "5"))
     d_grid = np.linspace(25.0, 90.0, n_g)
-    res = link(field, seeds, d_grid, tol_arcsec=args.tol, min_match=args.min_match)
+    res = link(field, seeds, d_grid, tol_arcsec=args.tol, min_match=args.min_match, fit_rms=args.fit_rms)
     print(f"chains: {len(res)}")
     if len(res):
         truth = res[res.obj0 >= 0]
