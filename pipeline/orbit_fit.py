@@ -38,10 +38,28 @@ def los(ra_deg, dec_deg):
     return equ_to_ecl(v)
 
 
+def position_at_distance(t, ra, dec, d):
+    """Heliocentric position with |P| = d along the given line of sight.
+
+    Solves |E + Delta*n| = d for the range Delta, which is not d.
+    """
+    E = earth_heliocentric(t)
+    n = los(ra, dec)
+    b = float(E @ n)
+    c = float(E @ E) - d * d
+    disc = b * b - c
+    if disc <= 0:
+        return None
+    Delta = -b + np.sqrt(disc)
+    return E + Delta * n
+
+
 def state_from_pair(t0, ra0, dec0, t1, ra1, dec1, d):
-    """Heliocentric state at t0 given two angles and a trial distance."""
-    P0 = earth_heliocentric(t0) + d * los(ra0, dec0)
-    P1 = earth_heliocentric(t1) + d * los(ra1, dec1)
+    """Heliocentric state at t0 given two angles and a trial heliocentric distance."""
+    P0 = position_at_distance(t0, ra0, dec0, d)
+    P1 = position_at_distance(t1, ra1, dec1, d)
+    if P0 is None or P1 is None:
+        return None, None
     return P0, (P1 - P0) / (t1 - t0)
 
 
@@ -49,7 +67,7 @@ def accel(r):
     return -MU * r / np.linalg.norm(r) ** 3
 
 
-def propagate(P0, v, t0, times, dt=6.0):
+def propagate(P0, v, t0, times, dt=4.0):
     """RK4 two-body propagation; returns positions at `times`."""
     P = np.array(P0, float); V = np.array(v, float)
     t = t0
@@ -92,11 +110,13 @@ def residuals(params, t0, times, ra_obs, dec_obs):
 
 def fit_orbit(t0, times, ra_obs, dec_obs, d_guess, ra0, dec0, ra1, dec1, t1):
     P0, v = state_from_pair(t0, ra0, dec0, t1, ra1, dec1, d_guess)
+    if P0 is None:
+        return None
     x0 = np.concatenate([P0, v])
     try:
         r = least_squares(residuals, x0, args=(t0, np.asarray(times),
                                                np.asarray(ra_obs), np.asarray(dec_obs)),
-                          diff_step=1e-6, max_nfev=25)
+                          diff_step=1e-6, max_nfev=15)
     except Exception:  # noqa: BLE001
         return None
     res = residuals(r.x, t0, np.asarray(times), np.asarray(ra_obs), np.asarray(dec_obs))

@@ -555,3 +555,31 @@ that the fit cannot absorb.
 
 Status: the fit is usable, the integration is not. Next session should fix the tolerance and
 the fit's initial guess before any real-cell run.
+
+### The geometry bug that mattered
+
+The initial state for the orbit fit was built as `P = E + d * n_hat`, using the heliocentric
+distance `d` as if it were the range from Earth. It is not: the object sits at heliocentric
+distance `d`, so the range Δ must be solved from
+
+```
+|E + Delta n_hat| = d   ->   Delta = -E.n + sqrt((E.n)^2 - |E|^2 + d^2)
+```
+
+With the wrong construction, |P| came out as 27.2 au for a d = 27.9 au object, and predictions
+drifted to over 1000″ after five years. With the fix, |P| = d exactly and the drift falls to
+50″ over the same baseline. That single error invalidated every linkage test before it.
+
+### Where the integration stands
+
+- Standalone orbit fit, correct geometry: 5 of 12 injected orbits recovered at rms < 1″;
+  best 0.15″, failures concentrated at the nearest objects (25–40 au), which look like local
+  minima in the six-parameter fit.
+- End-to-end linker: still returns zero chains. The remaining flaw is structural — the
+  iterative linker builds its initial state from an arbitrary source on the second night
+  rather than searching candidates, so it almost never starts from the right pair. Fixing that
+  means enumerating candidate pairs within a plausible angular window, which is the
+  combinatorial core of the problem and the part Cerati solved with kd-trees and a 6° cap.
+
+Status: geometry correct, fit working, linker still unproven. The next step is candidate-pair
+enumeration, not more tuning.

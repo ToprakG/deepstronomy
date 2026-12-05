@@ -87,6 +87,8 @@ def link(field, seeds, d_grid, tol_arcsec=10.0, min_match=2, fit_rms=None):
     trees = {n: cKDTree(unit(g.ra.values, g.dec.values)) for n, g in by_night.items()}
     thr = 2 * np.sin(np.radians(tol_arcsec / 3600) / 2)
     out = []
+    fits_done = 0
+    MAX_FITS = 800
     for (t0, ra0, dec0, obj0) in seeds:
         e0 = earth_heliocentric(t0)
         for t1 in nights:
@@ -116,11 +118,12 @@ def link(field, seeds, d_grid, tol_arcsec=10.0, min_match=2, fit_rms=None):
                     g2 = by_night[t2]
                     for k in np.nonzero(hit)[0]:
                         obs[k].append((t2, float(g2.ra.values[idx[k]]), float(g2.dec.values[idx[k]])))
-                for i in np.nonzero(match >= max(min_match, 3))[0]:
+                for i in np.nonzero(match >= max(min_match, 4))[0]:
                     o = [(t1, float(g1.ra.values[i]), float(g1.dec.values[i]))] + obs[i]
                     o = sorted({round(t, 3): (t, a, b) for t, a, b in o}.values())
                     rms = None
-                    if fit_rms is not None and len(o) >= 3:
+                    if fit_rms is not None and len(o) >= 4 and fits_done < MAX_FITS:
+                        fits_done += 1
                         ts = [x[0] for x in o]; ras = [x[1] for x in o]; decs = [x[2] for x in o]
                         r = fit_orbit(t0, ts, ras, decs, d, ra0, dec0,
                                       float(g1.ra.values[i]), float(g1.dec.values[i]), t1)
@@ -178,3 +181,53 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+def link_iterative(field, seeds, d_grid, tol_coarse=300.0, tol_fine=30.0,
+                   min_nights=4, rms_max=1.0, max_fits=600):
+    """Grid seed -> initial orbit -> predict -> re-match -> refit, repeated a few times."""
+    from scipy.spatial import cKDTree
+    from orbit_fit import fit_orbit, state_from_pair, predict_radec
+    nights = np.sort(field.night.unique())
+    by_night = {n: g for n, g in field.groupby("night")}
+    trees = {n: cKDTree(unit(g.ra.values, g.dec.values)) for n, g in by_night.items()}
+    out, fits = [], 0
+
+    for (t0, ra0, dec0, obj0) in seeds:
+        for t1 in nights:
+            if t1 == t0:
+                continue
+            g1 = by_night[t1]
+            for d in d_grid:
+                if fits >= max_fits:
+                    return pd.DataFrame(out)
+                fits += 1
+                P0, v = state_from_pair(t0, ra0, dec0, t1, float(g1.ra.values[0]),
+                                       float(g1.dec.values[0]), d)
+                obs = [(t0, ra0, dec0)]
+                tol = tol_coarse
+                rms = None
+                for _ in range(3):
+                    ra_p, dec_p = predict_radec(P0, v, t0, nights)
+                    obs = [(t0, ra0, dec0)]
+                    for t2, ra2, dec2 in zip(nights, ra_p, dec_p):
+                        d2, i2 = trees[t2].query(unit(ra2, dec2))
+                        if d2 < 2 * np.sin(np.radians(tol / 3600) / 2):
+                            g2 = by_night[t2]
+                            obs.append((float(t2), float(g2.ra.values[i2]),
+                                        float(g2.dec.values[i2])))
+                    obs = sorted({round(t, 3): (t, a, b) for t, a, b in obs}.values())
+                    if len(obs) < min_nights:
+                        break
+                    ts = [x[0] for x in obs]; ras = [x[1] for x in obs]; decs = [x[2] for x in obs]
+                    r = fit_orbit(t0, ts, ras, decs, d, ra0, dec0,
+                                  float(g1.ra.values[0]), float(g1.dec.values[0]), t1)
+                    if r is None:
+                        break
+                    P0, v = r["state"][:3], r["state"][3:]
+                    rms = r["rms"]
+                    tol = tol_fine
+                if rms is not None and rms < rms_max and len(obs) >= min_nights:
+                    out.append(dict(obj0=obj0, d=d, rms=rms, n_nights=len(obs),
+                                    ra=ra0, dec=dec0))
+    return pd.DataFrame(out)
