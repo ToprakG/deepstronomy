@@ -16,12 +16,13 @@ myself with my own centroiding, refit the orbit from my measurements alone, and 
 residual table — my position minus yours, per exposure, with the orbit I get and its uncertainty.
 
 I wouldn't compare my orbit to yours directly, because I tried the cheap version of that first and
-it doesn't work. I took the 19 objects in `designated_v3.psv` that have designations (370 positions)
-and asked JPL Horizons where each one was at your observation times. Most came back degrees off —
-but that residual is the orbit, not the astrometry: the designations are twenty-day arcs, and I'm
-extrapolating them back to 2013–2019. The one object with a real multi-opposition orbit, 2026 DS78
-(38 positions, three oppositions), agrees with Horizons to 0.41". Good sign for your measurements,
-useless as a test for the rest. Which is why the check has to happen in the pixels.
+it doesn't work. I took the 19 objects in `designated_v3.psv` that have designations (352 of the 370
+positions) and asked JPL Horizons where each one was at your observation times. One agrees: 2026 DS78,
+0.41" median over your 38 positions — and that one means something, because the MPC orbit has 742
+observations from 2025–2026 behind it, so it isn't fitted to your archival positions. The other
+eighteen come back 16" to 15,600" out, but that residual is the orbit, not the astrometry: their
+designations rest on arcs of 22 to 119 days, and I'm extrapolating them back to 2013–2019. So the
+test only works where the published orbit is good, which is one object in nineteen. Hence the pixels.
 
 Two things from that pass. Your machine-readable catalogue has 29 rows with Status D, but
 `designated_v3.psv` carries 20 objects — are the other nine in a later ancillary file, or not
