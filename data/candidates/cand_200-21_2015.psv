@@ -1,0 +1,26 @@
+# version=2017
+# observatory
+! mpcCode W84
+# submitter
+! name T. Gundogdu
+# observers
+! name archival DECam
+# measurers
+! name T. Gundogdu
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam (CTIO Blanco 4m) images. Positions and magnitudes from the NOIRLab Source Catalog DR2 (Gaia DR2 astrometric reference); obsTime = mid-exposure UTC.
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band
+OS0001  |CCD |W84 |2015-04-18T05:57:32.604Z|200.5226794|-19.8945390|0.143| 0.143|Gaia2 |23.57|  0.21|vr
+OS0001  |CCD |W84 |2015-04-19T05:37:11.644Z|200.5015008|-19.8836917|0.095| 0.095|Gaia2 |23.27|  0.14|vr
+OS0001  |CCD |W84 |2015-04-19T05:41:50.530Z|200.5014088|-19.8836779|0.105| 0.105|Gaia2 |23.20|  0.13|vr
+OS0001  |CCD |W84 |2015-04-19T05:46:30.487Z|200.5013806|-19.8836375|0.069| 0.069|Gaia2 |23.30|  0.14|vr
+OS0001  |CCD |W84 |2015-04-19T05:51:10.208Z|200.5013164|-19.8836186|0.167| 0.167|Gaia2 |23.12|  0.19|vr
+OS0001  |CCD |W84 |2015-04-21T05:41:40.280Z|200.4588239|-19.8615962|0.146| 0.145|Gaia2 |23.29|  0.21|vr
+OS0001  |CCD |W84 |2015-04-21T05:55:40.920Z|200.4586206|-19.8614578|0.135| 0.134|Gaia2 |23.12|  0.18|vr
+OS0001  |CCD |W84 |2015-04-22T05:36:55.051Z|200.4376815|-19.8504639|0.198| 0.198|Gaia2 |23.28|  0.19|vr
+OS0001  |CCD |W84 |2015-04-22T05:41:30.725Z|200.4375622|-19.8504233|0.108| 0.107|Gaia2 |23.14|  0.18|vr
+OS0001  |CCD |W84 |2015-04-22T05:46:10.997Z|200.4375325|-19.8504179|0.130| 0.130|Gaia2 |23.26|  0.19|vr

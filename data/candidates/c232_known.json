@@ -1,0 +1,1613 @@
+{
+ "trk": "OS0001",
+ "orbit": {
+  "frame": "equatorial",
+  "center": "barycentric",
+  "t0_jd_tdb": 2457166.675630175,
+  "x0": [
+   -27.986326355855194,
+   -37.22989303169654,
+   -20.133075181234638
+  ],
+  "v0": [
+   9.670448286716592e-05,
+   0.0021295905609515606,
+   0.0005149093559425229
+  ],
+  "cov": [
+   [
+    0.00021155010325193713,
+    0.0002801071020960831,
+    0.00015200043159933416,
+    -6.1080797364973805e-06,
+    -8.149879326097063e-06,
+    -4.494974069811515e-06
+   ],
+   [
+    0.0002801071020972829,
+    0.00037088175117271717,
+    0.00020125949663671514,
+    -8.08088956748223e-06,
+    -1.078215385594888e-05,
+    -5.946771221044107e-06
+   ],
+   [
+    0.00015200043160079084,
+    0.00020125949663778254,
+    0.00010921407044332805,
+    -4.376695196710471e-06,
+    -5.8397238673633e-06,
+    -3.220826580880451e-06
+   ],
+   [
+    -6.108079696914099e-06,
+    -8.080889515008743e-06,
+    -4.376695168219287e-06,
+    5.371766603764348e-07,
+    7.169377928502878e-07,
+    3.9564237341478223e-07
+   ],
+   [
+    -8.149879273261305e-06,
+    -1.0782153785907294e-05,
+    -5.8397238293332915e-06,
+    7.169377928497333e-07,
+    9.568543418923043e-07,
+    5.280404440738836e-07
+   ],
+   [
+    -4.49497404064586e-06,
+    -5.946771182380753e-06,
+    -3.2208265598876846e-06,
+    3.956423734137531e-07,
+    5.280404440729185e-07,
+    2.913993738860675e-07
+   ]
+  ],
+  "chi2": 3.597402832767814,
+  "n": 15,
+  "rms_arcsec": 0.05194277740529342,
+  "arc_days": 662.1862737152769,
+  "r_au": 50.74091164239413,
+  "bound": true,
+  "elements_bary": {
+   "a": 43.1330024358664,
+   "e": 0.8357728860819641,
+   "i": 155.17038681604797,
+   "node": 65.42581166467897,
+   "peri": 342.75332582872386,
+   "M": 304.62434504870043,
+   "frame": "ecliptic",
+   "center": "barycentric"
+  },
+  "elements_helio": {
+   "a": 43.006125697370116,
+   "e": 0.8353231440806832,
+   "i": 155.17516320811714,
+   "node": 65.4239352354798,
+   "peri": 342.83357149528996,
+   "M": 304.30080532609503,
+   "frame": "ecliptic",
+   "center": "heliocentric"
+  },
+  "residuals_arcsec": [
+   [
+    -0.07,
+    -0.031
+   ],
+   [
+    -0.053,
+    0.082
+   ],
+   [
+    -0.001,
+    -0.018
+   ],
+   [
+    0.02,
+    -0.035
+   ],
+   [
+    0.065,
+    0.003
+   ],
+   [
+    0.082,
+    -0.018
+   ],
+   [
+    0.018,
+    0.003
+   ],
+   [
+    0.016,
+    0.009
+   ],
+   [
+    0.023,
+    0.008
+   ],
+   [
+    0.038,
+    0.089
+   ],
+   [
+    -0.016,
+    0.004
+   ],
+   [
+    -0.075,
+    -0.026
+   ],
+   [
+    -0.047,
+    -0.069
+   ],
+   [
+    -0.019,
+    0.118
+   ],
+   [
+    0.019,
+    -0.118
+   ]
+  ]
+ },
+ "summary": {
+  "verdict": "possible:2001 OY108",
+  "trk": "OS0001",
+  "catalogue": [
+   {
+    "file": "Distant.txt",
+    "downloaded": "2026-12-06 00:28"
+   }
+  ],
+  "n_orbits": 9535,
+  "screened": 40,
+  "fits_run": 10,
+  "fits_converged": 10,
+  "undecided": [],
+  "matches": [],
+  "possible": [
+   "2001 OY108",
+   "2026 HQ21",
+   "2026 FK38",
+   "2026 GX22",
+   "2026 GL22",
+   "2026 GL24",
+   "2026 FL38",
+   "2003 LF7",
+   "2026 GB27",
+   "2026 GG21"
+  ],
+  "get_obs_sent": [
+   "2001 OY108",
+   "2003 LF7",
+   "2026 FK38",
+   "2026 FL38",
+   "2026 GG21",
+   "2026 GL22",
+   "2026 GX22",
+   "2026 GL24",
+   "2026 GB27",
+   "2026 HQ21"
+  ],
+  "backend": "internal",
+  "pairs": [
+   {
+    "name": "2001 OY108",
+    "desig": "2001 OY108",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 3.57,
+    "sepA_deg": [
+     1.4654,
+     1.466,
+     1.4666
+    ],
+    "sigA_deg": [
+     0.4015,
+     0.4011,
+     0.4007
+    ],
+    "sepB_deg": [
+     20.126,
+     20.14,
+     22.3943
+    ],
+    "pole_deg": 148.439,
+    "their": {
+     "a": 46.0509662,
+     "e": 0.0987074,
+     "i": 6.79306,
+     "arc": "1 days",
+     "nopp": 1.0,
+     "nobs": 3.0,
+     "U": "E",
+     "ref": "MPO 18350"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 7.01,
+     "max": 14.4,
+     "ours_max": 14.4,
+     "theirs_max": 9.28,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 3,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "568"
+     ],
+     "their_arc_mjd": [
+      52114.27778,
+      52115.30929
+     ],
+     "theirs_from_ours": {
+      "median": 5284.735,
+      "max": 5288.996
+     },
+     "elements": {
+      "a": 42.966862341100075,
+      "e": 0.8067832500985889,
+      "i": 151.5794775962884,
+      "node": 64.11740606715857,
+      "peri": 34.38648386479831,
+      "M": 66.9624937586332,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 18,
+     "count": 18,
+     "rms": 7.482,
+     "ours_max": 14.444,
+     "theirs_max": 12.105,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2026 HQ21",
+    "desig": "2026 HQ21",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 2.33,
+    "sepA_deg": [
+     1.0778,
+     1.0302,
+     0.962
+    ],
+    "sigA_deg": [
+     0.4534,
+     0.5053,
+     0.5526
+    ],
+    "sepB_deg": [
+     36.9754,
+     36.9705,
+     29.7695
+    ],
+    "pole_deg": 163.874,
+    "their": {
+     "a": 39.4457135,
+     "e": 0.2859628,
+     "i": 11.02578,
+     "arc": "54 days",
+     "nopp": 1.0,
+     "nobs": 13.0,
+     "U": "7",
+     "ref": "E2026-U78"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 97.436,
+     "max": 274.95,
+     "ours_max": 68.49,
+     "theirs_max": 274.95,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 13,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "X05"
+     ],
+     "their_arc_mjd": [
+      61151.312966122685,
+      61205.04380501158
+     ],
+     "theirs_from_ours": {
+      "median": 3661.529,
+      "max": 3880.339
+     },
+     "elements": {
+      "a": -15.136862161412695,
+      "e": 1.5072190550888631,
+      "i": 147.45423142190864,
+      "node": 62.937972854605945,
+      "peri": 304.94769847128475,
+      "M": NaN,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 28,
+     "count": 28,
+     "rms": 112.787,
+     "ours_max": 141.296,
+     "theirs_max": 269.205,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2026 FK38",
+    "desig": "2026 FK38",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 3.13,
+    "sepA_deg": [
+     1.3284,
+     1.3496,
+     1.3418
+    ],
+    "sigA_deg": [
+     0.4149,
+     0.4783,
+     0.543
+    ],
+    "sepB_deg": [
+     28.4767,
+     28.4757,
+     22.7256
+    ],
+    "pole_deg": 157.307,
+    "their": {
+     "a": 39.4102143,
+     "e": 0.2514801,
+     "i": 8.01768,
+     "arc": "70 days",
+     "nopp": 1.0,
+     "nobs": 27.0,
+     "U": "7",
+     "ref": "E2026-U79"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 99.742,
+     "max": 226.08,
+     "ours_max": 172.43,
+     "theirs_max": 226.08,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 27,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "X05"
+     ],
+     "their_arc_mjd": [
+      61129.37509021991,
+      61199.18735449074
+     ],
+     "theirs_from_ours": {
+      "median": 4819.825,
+      "max": 4848.778
+     },
+     "elements": {
+      "a": -21.416373735741026,
+      "e": 1.4507167349725218,
+      "i": 143.39803184910764,
+      "node": 62.01191162231752,
+      "peri": 302.87094006729626,
+      "M": NaN,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 42,
+     "count": 42,
+     "rms": 103.0,
+     "ours_max": 312.958,
+     "theirs_max": 248.643,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2026 GX22",
+    "desig": "2026 GX22",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 1.54,
+    "sepA_deg": [
+     0.5578,
+     0.7097,
+     0.8612
+    ],
+    "sigA_deg": [
+     0.4316,
+     0.4919,
+     0.5495
+    ],
+    "sepB_deg": [
+     21.8542,
+     21.8444,
+     17.9298
+    ],
+    "pole_deg": 178.583,
+    "their": {
+     "a": 42.9547523,
+     "e": 0.1015947,
+     "i": 26.25744,
+     "arc": "64 days",
+     "nopp": 1.0,
+     "nobs": 11.0,
+     "U": "8",
+     "ref": "E2026-TG8"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 104.698,
+     "max": 284.69,
+     "ours_max": 91.65,
+     "theirs_max": 284.69,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 11,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "X05"
+     ],
+     "their_arc_mjd": [
+      61139.37363064815,
+      61203.05938076389
+     ],
+     "theirs_from_ours": {
+      "median": 2567.649,
+      "max": 3093.677
+     },
+     "elements": {
+      "a": 28.887171770653264,
+      "e": 0.7499335704750634,
+      "i": 154.37518817901935,
+      "node": 65.09442008742356,
+      "peri": 20.865927038274474,
+      "M": 129.705937726982,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 26,
+     "count": 26,
+     "rms": 142.615,
+     "ours_max": 145.837,
+     "theirs_max": 289.28,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2026 GL22",
+    "desig": "2026 GL22",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 2.87,
+    "sepA_deg": [
+     1.2662,
+     1.389,
+     1.5113
+    ],
+    "sigA_deg": [
+     0.4316,
+     0.4938,
+     0.5526
+    ],
+    "sepB_deg": [
+     25.0105,
+     25.0001,
+     20.2991
+    ],
+    "pole_deg": 178.512,
+    "their": {
+     "a": 59.227758,
+     "e": 0.3482422,
+     "i": 23.81856,
+     "arc": "66 days",
+     "nopp": 1.0,
+     "nobs": 10.0,
+     "U": "7",
+     "ref": "E2026-TG8"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 118.561,
+     "max": 335.24,
+     "ours_max": 55.67,
+     "theirs_max": 335.24,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 10,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "X05"
+     ],
+     "their_arc_mjd": [
+      61139.3769878588,
+      61205.04380505787
+     ],
+     "theirs_from_ours": {
+      "median": 4987.336,
+      "max": 5423.993
+     },
+     "elements": {
+      "a": 103.26781399331153,
+      "e": 0.9056470216443705,
+      "i": 147.35756778231178,
+      "node": 62.91494827399799,
+      "peri": 327.8794995199566,
+      "M": 343.16676591502227,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 25,
+     "count": 25,
+     "rms": 149.118,
+     "ours_max": 116.61,
+     "theirs_max": 328.181,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2026 GL24",
+    "desig": "2026 GL24",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 3.79,
+    "sepA_deg": [
+     1.672,
+     1.7102,
+     1.7474
+    ],
+    "sigA_deg": [
+     0.4316,
+     0.4687,
+     0.5072
+    ],
+    "sepB_deg": [
+     20.825,
+     20.8182,
+     16.9738
+    ],
+    "pole_deg": 144.122,
+    "their": {
+     "a": 41.8957136,
+     "e": 0.0568909,
+     "i": 14.45093,
+     "arc": "40 days",
+     "nopp": 1.0,
+     "nobs": 10.0,
+     "U": "8",
+     "ref": "E2026-T09"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 140.191,
+     "max": 303.36,
+     "ours_max": 268.45,
+     "theirs_max": 303.36,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 10,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "X05"
+     ],
+     "their_arc_mjd": [
+      61139.37195744213,
+      61179.25456864583
+     ],
+     "theirs_from_ours": {
+      "median": 6121.357,
+      "max": 6287.927
+     },
+     "elements": {
+      "a": -4.507043886776578,
+      "e": 3.4519203361015864,
+      "i": 140.71217521909392,
+      "node": 61.508483960368075,
+      "peri": 283.36240747437694,
+      "M": NaN,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 25,
+     "count": 25,
+     "rms": 157.104,
+     "ours_max": 439.329,
+     "theirs_max": 179.646,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2026 FL38",
+    "desig": "2026 FL38",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 3.98,
+    "sepA_deg": [
+     1.6964,
+     1.6125,
+     1.4813
+    ],
+    "sigA_deg": [
+     0.4165,
+     0.4996,
+     0.5734
+    ],
+    "sepB_deg": [
+     35.9056,
+     35.9012,
+     29.1523
+    ],
+    "pole_deg": 158.218,
+    "their": {
+     "a": 39.3182453,
+     "e": 0.3073701,
+     "i": 8.18237,
+     "arc": "90 days",
+     "nopp": 1.0,
+     "nobs": 32.0,
+     "U": "7",
+     "ref": "E2026-U79"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 150.352,
+     "max": 410.76,
+     "ours_max": 171.53,
+     "theirs_max": 410.76,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 32,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "X05"
+     ],
+     "their_arc_mjd": [
+      61130.230295277775,
+      61220.105207719906
+     ],
+     "theirs_from_ours": {
+      "median": 6095.343,
+      "max": 6096.673
+     },
+     "elements": {
+      "a": -10.770849298675623,
+      "e": 1.5225188033794117,
+      "i": 141.3056662164467,
+      "node": 61.59511156368353,
+      "peri": 307.2434805064573,
+      "M": NaN,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 47,
+     "count": 47,
+     "rms": 165.529,
+     "ours_max": 486.985,
+     "theirs_max": 497.134,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2003 LF7",
+    "desig": "2003 LF7",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 4.88,
+    "sepA_deg": [
+     1.4067,
+     1.4942,
+     1.5444
+    ],
+    "sigA_deg": [
+     0.3447,
+     0.3242,
+     0.3066
+    ],
+    "sepB_deg": [
+     26.7699,
+     26.7689,
+     30.8342
+    ],
+    "pole_deg": 152.786,
+    "their": {
+     "a": 39.4655924,
+     "e": 0.1267207,
+     "i": 3.1871,
+     "arc": "37 days",
+     "nopp": 1.0,
+     "nobs": 6.0,
+     "U": "E",
+     "ref": "MPO 50768"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 169.417,
+     "max": 430.12,
+     "ours_max": 249.6,
+     "theirs_max": 430.12,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 6,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "568",
+      "807"
+     ],
+     "their_arc_mjd": [
+      52791.1211,
+      52828.38144
+     ],
+     "theirs_from_ours": {
+      "median": 5320.613,
+      "max": 5564.723
+     },
+     "elements": {
+      "a": 43.63968464500486,
+      "e": 0.7509630114947126,
+      "i": 146.46402948017592,
+      "node": 62.707367820412315,
+      "peri": 350.5141128028706,
+      "M": 252.85111998155224,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 21,
+     "count": 21,
+     "rms": 247.642,
+     "ours_max": 134.459,
+     "theirs_max": 479.848,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2026 GB27",
+    "desig": "2026 GB27",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 4.69,
+    "sepA_deg": [
+     2.0875,
+     2.0707,
+     2.0283
+    ],
+    "sigA_deg": [
+     0.4351,
+     0.4958,
+     0.5526
+    ],
+    "sepB_deg": [
+     32.6577,
+     32.6539,
+     26.5912
+    ],
+    "pole_deg": 159.17,
+    "their": {
+     "a": 39.7253111,
+     "e": 0.2482517,
+     "i": 7.3145,
+     "arc": "64 days",
+     "nopp": 1.0,
+     "nobs": 12.0,
+     "U": "7",
+     "ref": "E2026-U78"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 222.834,
+     "max": 525.78,
+     "ours_max": 390.38,
+     "theirs_max": 525.78,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 12,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "X05"
+     ],
+     "their_arc_mjd": [
+      61141.339192175925,
+      61205.04488216435
+     ],
+     "theirs_from_ours": {
+      "median": 7465.861,
+      "max": 7531.913
+     },
+     "elements": {
+      "a": 23.386356214606618,
+      "e": 0.7741285033442309,
+      "i": 160.9128455918783,
+      "node": 68.42744688314266,
+      "peri": 30.44956369526674,
+      "M": 99.83665717731263,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 27,
+     "count": 27,
+     "rms": 236.18,
+     "ours_max": 673.744,
+     "theirs_max": 332.204,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2026 GG21",
+    "desig": "2026 GG21",
+    "src": "Distant.txt",
+    "A": true,
+    "B": false,
+    "C": false,
+    "chiA": 3.73,
+    "sepA_deg": [
+     1.647,
+     1.5561,
+     1.4369
+    ],
+    "sigA_deg": [
+     0.4316,
+     0.5101,
+     0.5758
+    ],
+    "sepB_deg": [
+     27.9516,
+     27.9437,
+     22.9928
+    ],
+    "pole_deg": 176.157,
+    "their": {
+     "a": 42.7739772,
+     "e": 0.184557,
+     "i": 21.9922,
+     "arc": "83 days",
+     "nopp": 1.0,
+     "nobs": 20.0,
+     "U": "7",
+     "ref": "E2026-T09"
+    },
+    "B2": false,
+    "sepB2_deg": null,
+    "link": {
+     "rms": 248.35,
+     "max": 605.72,
+     "ours_max": 397.55,
+     "theirs_max": 605.72,
+     "linkable": false
+    },
+    "joint": {
+     "n_theirs": 20,
+     "n_shared": 0,
+     "shared_sep_max": null,
+     "stations": [
+      "X05"
+     ],
+     "their_arc_mjd": [
+      61139.368186354164,
+      61222.133856064815
+     ],
+     "theirs_from_ours": {
+      "median": 5649.567,
+      "max": 5928.339
+     },
+     "elements": {
+      "a": 38.86771889575961,
+      "e": 0.716029288139355,
+      "i": 143.29023151495412,
+      "node": 61.96877386268775,
+      "peri": 339.35729637686956,
+      "M": 278.400611590718,
+      "frame": "ecliptic",
+      "center": "barycentric"
+     },
+     "backend": "internal",
+     "used": 35,
+     "count": 35,
+     "rms": 306.672,
+     "ours_max": 828.496,
+     "theirs_max": 564.291,
+     "theirs_frac": 0.0,
+     "match": false,
+     "rule": null
+    },
+    "undecided": false,
+    "match": false
+   },
+   {
+    "name": "2002 GY31",
+    "desig": "2002 GY31",
+    "src": "Distant.txt",
+    "sepB2_deg": 4.9607,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 314.236,
+     "max": 842.44,
+     "ours_max": 842.44,
+     "theirs_max": 289.65,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "1999 JC132",
+    "desig": "1999 JC132",
+    "src": "Distant.txt",
+    "sepB2_deg": 4.202,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 314.785,
+     "max": 891.67,
+     "ours_max": 891.67,
+     "theirs_max": 89.67,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 MB388",
+    "desig": "2025 MB388",
+    "src": "Distant.txt",
+    "sepB2_deg": 2.3544,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 376.523,
+     "max": 1076.73,
+     "ours_max": 1076.73,
+     "theirs_max": 181.96,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "1999 JK132",
+    "desig": "1999 JK132",
+    "src": "Distant.txt",
+    "sepB2_deg": 3.1765,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 382.502,
+     "max": 1077.0,
+     "ours_max": 1077.0,
+     "theirs_max": 274.29,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2010 HG109",
+    "desig": "2010 HG109",
+    "src": "Distant.txt",
+    "sepB2_deg": 12.2607,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 387.831,
+     "max": 1019.76,
+     "ours_max": 1019.76,
+     "theirs_max": 472.45,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2026 HT18",
+    "desig": "2026 HT18",
+    "src": "Distant.txt",
+    "sepB2_deg": 7.4556,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 390.906,
+     "max": 868.73,
+     "ours_max": 702.41,
+     "theirs_max": 868.73,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2026 HX21",
+    "desig": "2026 HX21",
+    "src": "Distant.txt",
+    "sepB2_deg": 14.2649,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 394.361,
+     "max": 926.69,
+     "ours_max": 631.71,
+     "theirs_max": 926.69,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 MM395",
+    "desig": "2025 MM395",
+    "src": "Distant.txt",
+    "sepB2_deg": 9.7866,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 401.878,
+     "max": 1116.39,
+     "ours_max": 1116.39,
+     "theirs_max": 341.92,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 ME399",
+    "desig": "2025 ME399",
+    "src": "Distant.txt",
+    "sepB2_deg": 7.9605,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 419.713,
+     "max": 1158.47,
+     "ours_max": 1158.47,
+     "theirs_max": 391.6,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2010 HD112",
+    "desig": "2010 HD112",
+    "src": "Distant.txt",
+    "sepB2_deg": 4.3689,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 423.176,
+     "max": 1094.53,
+     "ours_max": 1094.53,
+     "theirs_max": 555.41,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2001 KZ76",
+    "desig": "2001 KZ76",
+    "src": "Distant.txt",
+    "sepB2_deg": 2.791,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 429.19,
+     "max": 1088.77,
+     "ours_max": 1088.77,
+     "theirs_max": 612.03,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 MX351",
+    "desig": "2025 MX351",
+    "src": "Distant.txt",
+    "sepB2_deg": 2.921,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 448.806,
+     "max": 1240.37,
+     "ours_max": 1240.37,
+     "theirs_max": 410.62,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 MD398",
+    "desig": "2025 MD398",
+    "src": "Distant.txt",
+    "sepB2_deg": 2.1991,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 471.313,
+     "max": 1265.58,
+     "ours_max": 1265.58,
+     "theirs_max": 557.33,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2000 GF147",
+    "desig": "2000 GF147",
+    "src": "Distant.txt",
+    "sepB2_deg": 4.4425,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 504.602,
+     "max": 1293.89,
+     "ours_max": 1293.89,
+     "theirs_max": 697.12,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 MO403",
+    "desig": "2025 MO403",
+    "src": "Distant.txt",
+    "sepB2_deg": 14.3122,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 506.209,
+     "max": 1328.44,
+     "ours_max": 1328.44,
+     "theirs_max": 650.58,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2000 FY53",
+    "desig": "2000 FY53",
+    "src": "Distant.txt",
+    "sepB2_deg": 10.9988,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 535.575,
+     "max": 1354.17,
+     "ours_max": 1354.17,
+     "theirs_max": 777.17,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2026 HR18",
+    "desig": "2026 HR18",
+    "src": "Distant.txt",
+    "sepB2_deg": 13.9591,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 548.593,
+     "max": 1275.87,
+     "ours_max": 922.17,
+     "theirs_max": 1275.87,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 ME397",
+    "desig": "2025 ME397",
+    "src": "Distant.txt",
+    "sepB2_deg": 3.2351,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 551.12,
+     "max": 1427.88,
+     "ours_max": 1427.88,
+     "theirs_max": 770.75,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2002 GU32",
+    "desig": "2002 GU32",
+    "src": "Distant.txt",
+    "sepB2_deg": 12.7733,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 560.966,
+     "max": 1183.24,
+     "ours_max": 1183.24,
+     "theirs_max": 1119.03,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2026 HM18",
+    "desig": "2026 HM18",
+    "src": "Distant.txt",
+    "sepB2_deg": 4.7304,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 593.738,
+     "max": 1487.0,
+     "ours_max": 1487.0,
+     "theirs_max": 897.81,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 ML394",
+    "desig": "2025 ML394",
+    "src": "Distant.txt",
+    "sepB2_deg": 4.4641,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 682.667,
+     "max": 1706.85,
+     "ours_max": 1706.85,
+     "theirs_max": 1035.87,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 MR403",
+    "desig": "2025 MR403",
+    "src": "Distant.txt",
+    "sepB2_deg": 4.2087,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 788.305,
+     "max": 1954.36,
+     "ours_max": 1954.36,
+     "theirs_max": 1249.8,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 MB399",
+    "desig": "2025 MB399",
+    "src": "Distant.txt",
+    "sepB2_deg": 4.5634,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 797.288,
+     "max": 1934.5,
+     "ours_max": 1934.5,
+     "theirs_max": 1289.53,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2005 GW210",
+    "desig": "2005 GW210",
+    "src": "Distant.txt",
+    "sepB2_deg": 11.747,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 990.56,
+     "max": 2251.26,
+     "ours_max": 2251.26,
+     "theirs_max": 1891.74,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2006 HS122",
+    "desig": "2006 HS122",
+    "src": "Distant.txt",
+    "sepB2_deg": 3.0178,
+    "pick": "single",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 1059.765,
+     "max": 2533.45,
+     "ours_max": 2342.73,
+     "theirs_max": 2533.45,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2025 XX21",
+    "desig": "2025 XX21",
+    "src": "Distant.txt",
+    "sepB2_deg": 9.4935,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 2580.424,
+     "max": 7193.41,
+     "ours_max": 2035.94,
+     "theirs_max": 7193.41,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2016 LG90",
+    "desig": "2016 LG90",
+    "src": "Distant.txt",
+    "sepB2_deg": 9.193,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 6718.756,
+     "max": 17651.21,
+     "ours_max": 17651.21,
+     "theirs_max": 7298.71,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2016 LV89",
+    "desig": "2016 LV89",
+    "src": "Distant.txt",
+    "sepB2_deg": 9.3906,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 7191.829,
+     "max": 18912.48,
+     "ours_max": 18912.48,
+     "theirs_max": 7797.44,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2016 LT89",
+    "desig": "2016 LT89",
+    "src": "Distant.txt",
+    "sepB2_deg": 9.5484,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 7695.814,
+     "max": 20240.69,
+     "ours_max": 20240.69,
+     "theirs_max": 8337.77,
+     "linkable": false
+    },
+    "match": false
+   },
+   {
+    "name": "2016 LJ90",
+    "desig": "2016 LJ90",
+    "src": "Distant.txt",
+    "sepB2_deg": 14.8311,
+    "pick": "pole",
+    "A": false,
+    "B": false,
+    "C": false,
+    "B2": true,
+    "link": {
+     "rms": 13791.021,
+     "max": 36310.74,
+     "ours_max": 36310.74,
+     "theirs_max": 14900.51,
+     "linkable": false
+    },
+    "match": false
+   }
+  ],
+  "rules": {
+   "clones": 40,
+   "chi": 5.0,
+   "sig_floor_deg": 0.01,
+   "near_deg": 5.0,
+   "b_deg": 0.3,
+   "pole_deg": 1.0,
+   "link_starts": 20,
+   "link_rms": 2.0,
+   "link_max": 5.0,
+   "match_used": 0.9,
+   "match_rms": 0.4,
+   "match_max": 1.5,
+   "loose_their_frac": 0.8,
+   "their_sigma": 0.3,
+   "Q_min": 5.0,
+   "gate_q": 2.0,
+   "gate_Q": 0.5,
+   "dup_dt": 120.0,
+   "dup_sep": 2.0,
+   "orbit_gate": 600.0,
+   "same_dt_s": 5.0,
+   "same_sep": 1.0,
+   "robust_their_frac": 0.95,
+   "robust_used": 0.8,
+   "rows_multi_deg": 0.5,
+   "rows_single_deg": 15.0,
+   "rows_n": 15
+  }
+ },
+ "inputs": {
+  "key": "a9ce7062604c84c49743",
+  "orbitsift": "0.1.0"
+ }
+}

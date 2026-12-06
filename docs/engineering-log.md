@@ -583,3 +583,55 @@ drifted to over 1000″ after five years. With the fix, |P| = d exactly and the 
 
 Status: geometry correct, fit working, linker still unproven. The next step is candidate-pair
 enumeration, not more tuning.
+
+## OrbitSift on this machine, and the query that looked like a network problem
+
+We stopped building a linker and installed Gioele Cerati's (github.com/gioelecerati/OrbitSift).
+It reproduces its own benchmark on this laptop: tile 018-08 in 8.5 s, the known TNO 2014 QX441
+found blind at 0.0″, the chance alignment vetoed as a cosmic-ray trail. Two setup requirements:
+`SSL_CERT_FILE` must point at certifi (otherwise the JPL identification step fails silently, with
+a certificate error buried in the retry loop) and `ORBITSIFT_CONTACT` must be set (the archives
+want a User-Agent).
+
+### The first 200-tile run was 55% timeouts, and it was not the network
+
+Per-tile wall time looked like a bandwidth problem. It is not: a tile's orphan catalogue is
+2–3 MB. Measured against Data Lab on 2026-12-05, one 1 deg² tile of NSC DR2 single-night objects:
+
+| query | server time | bytes | rows |
+|---|---|---|---|
+| objects, 15 columns, no joins | 8.6 s | 2.4 MB | 17,985 |
+| + `LEFT JOIN` Gaia DR3 crossmatch | 274 s | — | 17,985 |
+| + both crossmatch joins | > 800 s, gateway disconnect | — | — |
+| Gaia crossmatch by position, alone | 4.8 s | 0.25 MB | 7,860 |
+| LS DR10 crossmatch by position, alone | 9.0 s | 1.7 MB | 55,825 |
+
+The joins add no rows (the crossmatch is 1:1 for our sources) but Data Lab will not push the
+tile's spatial predicate through them, so it scans the crossmatch tables instead of using the
+index. The gateway then kills the query at ~600 s with a 502/504. Those "network timeouts" were
+five-to-thirteen-minute server-side queries.
+
+Fetching the three tables separately and joining in memory is exact — verified on a 0.25 deg²
+box against the original query: 1,288 rows, same ids, 0 differing static flags — and takes
+~30 s instead of 274–800 s.
+
+The second cost was `nsc_dr2.exposure`: one row per CCD per exposure, no usable index, 2–89 s
+per tile for 251 rows. Exposures depend only on the sky, so the strip is fetched once (24,884
+rows, 174 s, 2 MB) and filtered locally.
+
+A tile now takes ~35 s, of which 0.5–2 s is the linking. Same result per tile, and it is
+kinder to a shared service than the 600 s queries were.
+
+### Vetting the first candidate
+
+Tile 200-21 produced a link at RA 200.50, Dec −20.04, V 23.3: 5 nights, 11 NSC measurements,
+2014-04 to 2015-04, rms 0.079″, bound, a 56 au, e 0.22, i 128°. The orbit is retrograde, which
+two oppositions over 358 days can produce from noise, so the candidate needed the vetoes run in
+the right order.
+
+- `known-check`: 9,535 MPC orbits screened, 10 joint fits converged, no match. The "possible"
+  list is ten objects the 358-day arc cannot separate, not identifications.
+- `precover`: 6 tiles of NSC DR2 along the orbit cloud, 60,671 single-night objects, 7 inside
+  the cloud, expected 11.9 real detections, found 0. No earlier or later NSC detection.
+- `confirm` (independent forced photometry on images the link was never found on) needs the
+  local exposure tables; building them.
