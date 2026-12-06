@@ -3,6 +3,15 @@
 Between 2026-12-05 and 2026-12-06 we pointed Gioele Cerati's OrbitSift at a strip of sky and let it
 run for two and a half hours. This is what came back, and what it means.
 
+The linking, vetting and orbit fitting are his, not ours. If you use this, cite the software:
+
+> Cerati, G. (2026). *OrbitSift: Linking, Vetting and Archival Extension of Outer Solar System
+> Orbits from Single-Night Catalogue Detections.* arXiv:2612.01499.
+> Software: doi:10.5281/zenodo.24568670 (BSD-3-Clause).
+
+What we added is the per-tile fetch fix in `pipeline/orbitsift_fast.py` (see the engineering log),
+the choice of region, and the analysis below.
+
 ## The region
 
 The target was the ecliptic band where distant objects concentrate, restricted to the southern sky

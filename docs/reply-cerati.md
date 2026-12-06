@@ -7,35 +7,53 @@
 
 Hi Gioele,
 
-Thanks — happy to be specific, and thanks for the offer of the public ones.
+Thanks for the reply, and yes — anything you send stays private. Not published, not submitted to
+the MPC, not circulated, and nothing derived from it released before you've done that yourself.
+Same rule I'd want for my own.
 
-What I want to do is an independent check of the *links*: take a candidate, re-measure its
-positions in the public DECam and PS1 images myself, refit the orbit from scratch, and see
-whether I land on your residuals or on something different. Not precovery hunting, not looking
-for them in other archives, not looking for new objects — just whether an independent set of
-measurements reproduces the orbit. If my fit disagrees with yours, that's the interesting
-result either way, and it's worth knowing.
+You asked what the check would be, so concretely: I'd re-measure each position in the DECam image
+myself with my own centroiding, refit the orbit from my measurements alone, and send you the
+residual table — my position minus yours, per exposure, with the orbit I get and its uncertainty.
 
-On confidentiality: understood and agreed. The private positions stay private, nothing gets
-published, nothing goes to the MPC, and nothing derived from them gets circulated before you've
-done that yourself.
+I wouldn't compare my orbit to yours directly, because I tried the cheap version of that first and
+it doesn't work. I took the 19 objects in `designated_v3.psv` that have designations (370 positions)
+and asked JPL Horizons where each one was at your observation times. Most came back degrees off —
+but that residual is the orbit, not the astrometry: the designations are twenty-day arcs, and I'm
+extrapolating them back to 2013–2019. The one object with a real multi-opposition orbit, 2026 DS78
+(38 positions, three oppositions), agrees with Horizons to 0.41". Good sign for your measurements,
+useless as a test for the rest. Which is why the check has to happen in the pixels.
 
-I'll start with the public ones. I already have `designated_v3.psv` from the ancillary files —
-20 objects and 370 positions — so if the 42 include others from the preprints I'd take those
-too, but I'd rather show you a finished check on a handful than a promise about all of them.
+Two things from that pass. Your machine-readable catalogue has 29 rows with Status D, but
+`designated_v3.psv` carries 20 objects — are the other nine in a later ancillary file, or not
+released yet? And your registry says 38 are with the MPC and none designated, so I read the "42"
+as those 38 plus four since. If it's a different list, I'd rather work from the right one. If you
+can send the 42 as a CSV of designation, epoch, RA/Dec and magnitude, that's all I need.
 
-The project is here: [repo link]. It's two null results with measured limits — a re-search of
-the PS1 detection catalogue, and a single-transit search over about 30,000 TESS light curves —
-plus the pipeline that produced both. One honest caveat: the multi-year orbit linker is still
-in development, so a check on your objects right now would be a two-body fit against my own
-image measurements rather than the full pipeline. That's enough to test whether the links are
-real; it isn't yet a general TNO finder.
+I also installed OrbitSift, and it's good. It reproduced your 018-08 result on this laptop exactly:
+2014 QX441 found blind at 0.0" in 8.5 s, the chance alignment vetoed as a cosmic-ray trail. I then
+ran it over 400 deg² of the ecliptic strip (RA 200–340, Dec −30 to −20) — 10,639 links vetted, 27
+survivors, and eight of the MPC's own objects recovered at 0.01–7" as a sanity check. Two things
+about it you might want:
 
-If it's useful I'll send you the residuals table for the first few when they're done, and you
-can tell me whether the method looks worth extending before either of us spends more time on
-it.
+The per-tile fetch is much faster if the Gaia and Legacy Survey crossmatches are joined in memory
+rather than in ADQL. Data Lab won't push the tile's spatial cut through those LEFT JOINs, so one
+tile costs 4–13 minutes server-side and sometimes dies at the gateway; fetched separately it's about
+35 seconds for the whole tile, identical rows and identical static flags.
 
-Thanks for being open to this.
+And on the single-tile path the 30,000 objects/deg² density cut isn't applied — it's only in
+`block_orphans`. Thirty-eight of my 400 tiles were above it and produced 80% of all the links and
+none of the survivors, including one tile with 151,293 single-night objects that burned 27 minutes.
+Both fixes are small; I can send them as a diff or open a PR if you'd like.
+
+On what I'd take on: five objects done properly beats a promise about all of them. If the public 42
+are unencumbered I'll start there, and if you'd trust me with a few of the private ones I'd start
+with the shortest arcs, since that's where an independent measurement either confirms the link or
+breaks it. If any of them show up in older public imaging — PS1 2009–2014, ZTF — extending the arc
+is the obvious next step, and it's the part where I'd actually add something rather than repeat you.
+
+The repo is here: [repo link]. Fair warning, it's mostly null results with measured limits — a PS1
+re-search, a TESS single-transit search — plus the survey above. The multi-year linker in it is
+superseded by yours, and I'd rather use yours.
 
 Best,
 Toprak
@@ -44,9 +62,10 @@ Toprak
 
 ## Before you send
 
-- **Push the repo first.** He asked for it, and the link 404s until `gh auth login` and the
-  push happen. If it can't go public today, say so and offer to send it later rather than
-  sending a dead link.
-- Confirm the 20 vs 42 discrepancy in your own words — his 42 may come from several preprints.
-- Keep the caveat about the linker. He'll find it either way, and volunteering it is worth
-  more than a claim that later gets tested.
+- **Push the repo first, or delete that sentence.** A 404 link in a first reply is worse than no link.
+- Keep the two OrbitSift fixes in. They're specific, checkable, and cost you nothing — they're the
+  reason this reads as a colleague's email rather than a request.
+- If he sends the private positions, reply with a one-line acknowledgement of the confidentiality
+  terms before anything else, then do the work and send residuals in one batch. No drip-feed.
+- Don't send a residuals table you haven't looked at yourself. The 0.41" on 2026 DS78 is the number
+  to beat; if a short-arc object comes back at degrees, check your own centroiding before writing.

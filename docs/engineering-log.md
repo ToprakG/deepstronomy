@@ -586,7 +586,8 @@ enumeration, not more tuning.
 
 ## OrbitSift on this machine, and the query that looked like a network problem
 
-We stopped building a linker and installed Gioele Cerati's (github.com/gioelecerati/OrbitSift).
+We stopped building a linker and installed Gioele Cerati's (github.com/gioelecerati/OrbitSift;
+arXiv:2612.01499, doi:10.5281/zenodo.24568670, BSD-3-Clause, sole author).
 It reproduces its own benchmark on this laptop: tile 018-08 in 8.5 s, the known TNO 2014 QX441
 found blind at 0.0″, the chance alignment vetoed as a cosmic-ray trail. Two setup requirements:
 `SSL_CERT_FILE` must point at certifi (otherwise the JPL identification step fails silently, with
