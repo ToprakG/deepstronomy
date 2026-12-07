@@ -56,6 +56,11 @@ The two hypotheses also predict **different sky**, eight degrees apart:
 The uncertainty is almost entirely *along* the track — the strips are a few arcminutes wide and
 several degrees long. That is what makes the request small: a linear mosaic, not an area search.
 
+One caveat, stated plainly: those widths come from the fit's own covariance, and a two-opposition
+arc with one night at each end is a thin basis. If the covariance is optimistic, the strips are
+longer than computed. The safe version of this request extends each strip by 1–2° at both ends,
+which costs two or three extra pointings and does not change the total by more than about 50%.
+
 ![finder](img/os232_finder.png)
 
 ## 3. Observing plan
@@ -80,14 +85,28 @@ second; a 1 deg² camera needs six and three.
 | 1 m, 1 deg² | ≈ 1200–1800 s | 9 | ≈ 3–4.5 h |
 | 4 m, 0.3 deg² | ≈ 60–90 s | 15 | ≈ 0.5 h |
 
-**Window.** March 2027. RA 15h, Dec −25 transits near 3 a.m. from a southern site and is observable
-for most of the night; the strips are within 5° of the zenith from Cerro Tololo. Dark time is
-required — the object is faint and the field is uncrowded.
+**Window.** December 2026 to April 2027, best in March. RA 15h, Dec −25 is within 5° of the zenith
+from Cerro Tololo and transits near 3 a.m. in mid-March; in December it is up in the pre-dawn only.
+Dark time is required — the object is faint and the field is uncrowded.
+
+## 4. Getting the time without an institution
+
+This does not have to wait for a proposal cycle. A 1 m telescope at a dark site reaching V ≈ 22.8 in
+20–30 minutes of integration is rentable by the hour from the commercial remote observatories
+(iTelescope, Telescope Live, Chilescope, e-EyE and similar). Three hours is typically a few hundred
+dollars — inside the $500 the project already asks for — and the queue can be booked weeks ahead.
+
+If a facility with a 2 m and a 0.4 deg² camera is available instead (LCO's Faulkes network, a
+national 2 m), the same programme is 1.1 hours and the request is proportionally smaller. Either
+way the ask is under one night.
+
+It is also worth checking whether Rubin covers RA 226 before March: if it does, the recovery
+happens in the alert stream for free, and this request becomes unnecessary.
 
 **Conditions.** Seeing is not critical (2″ is fine); photometric sky is not required for detection,
 only for the magnitude.
 
-## 4. If we find it, and if we do not
+## 5. If we find it, and if we do not
 
 **If a source moves as predicted**, we ask for two more nights within a month. That gives a
 12-year arc, a secure orbit, and an MPC submission under the observing station's code, with the
@@ -100,7 +119,7 @@ one night, which is exactly why it is worth taking now rather than after another
 Either outcome is publishable: the survey result stands on its own, and this turns "27 survivors" into
 "26 survivors and one object with a measured distance".
 
-## 5. Data and credit
+## 6. Data and credit
 
 All positions, the survey code, and the two candidate orbits are public in the project repository.
 If OS-232 turns out to be one of the unpublished candidates from a concurrent independent search
