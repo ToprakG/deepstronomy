@@ -1,0 +1,18 @@
+{
+ "summary": {
+  "verdict": "written",
+  "tile": "345-11",
+  "source": "fink",
+  "sources": 2411,
+  "detections": 1381,
+  "nights": 9,
+  "exposures": 646,
+  "rows": "data/rubin/345-10/345-11.csv.gz",
+  "exposure_table": "data/rubin/345-10/exposures.csv",
+  "site": "X05"
+ },
+ "inputs": {
+  "key": "c71f813d606589d36e5e",
+  "orbitsift": "0.1.0"
+ }
+}

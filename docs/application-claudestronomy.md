@@ -55,12 +55,15 @@ and is the only genuinely unsearched sky — and it is unsearchable by catalogue
 
 ## What we propose to do
 
-**Phase 1 — ecliptic orbit link (4–6 weeks).** Build the multi-year orbit linker that our
-three-night test showed is required: position-only linking with a distance grid and a bound-
-orbit constraint, validated against held-out known objects the way Cerati (2026) did. Target
-the ~1,540 deg² ecliptic strip at Dec < −20°, sampled to stay within local disk limits.
-Deliverable: a candidate list with per-object evidence, an injection–recovery completeness
-curve, and a calibrated null if nothing survives.
+**Phase 1 — ecliptic orbit link (done).** We stopped building a linker and used Cerati's
+OrbitSift instead, after reproducing its published benchmark on our own machine. We ran 400 deg²
+of the ecliptic strip at Dec < −20°: 10,639 links vetted, 27 survivors at 24 positions, and 8
+recovered MPC objects at 0.01–7″, which is the calibration. Eighty per cent of the raw links and
+none of the survivors came from the 38 tiles above OrbitSift's own 30,000 objects deg⁻² density
+limit — a bug in its single-tile path, fixed and reported. One survivor, **OS-232**, has thirteen
+detections over five nights at rms 0.03″, is not in the MPC, and has two competing second epochs
+that disagree. Recovering it needs one night on a 1–2 m telescope; the request, the two predicted
+strips and the exposure estimates are in [`observing-proposal.md`](observing-proposal.md).
 
 **Phase 2 — plane difference imaging (needs compute).** PS1 single-epoch warps are public:
 skycell 0584 at b = −3.3° has 220 i-band exposures. Naive difference imaging leaves residuals
@@ -70,13 +73,18 @@ the only route into the 10° band and the only phase with real discovery space.
 
 ## What would help
 
-1. **~$500 of cloud compute with data locality** (AWS `us-east-1`, where the PS1 and TESS
+1. **Two hours on a 1–2 m telescope with a wide-field camera, in March 2027.** This is the
+   smallest and most concrete thing on the list, and the only one that turns a candidate into a
+   named object: mosaicking two strips of 0.27 and 0.04 deg² to V = 23 recovers OS-232, decides
+   between its two orbits, and gives a 12-year arc. Details, exposure times and the finder chart
+   are in [`observing-proposal.md`](observing-proposal.md).
+2. **~$500 of cloud compute with data locality** (AWS `us-east-1`, where the PS1 and TESS
    buckets live). This removes the 19-day download and 2.5 TB of local disk that currently
    block Phase 2. We do not need GPUs; we need to process where the data already are.
-2. **An introduction to an observer or a high-resolution imaging programme** for TESS
+3. **An introduction to an observer or a high-resolution imaging programme** for TESS
    candidates. Every candidate we produce needs speckle or adaptive optics to exclude
    sub-arcsecond blends, and that is a conversation rather than a purchase.
-3. **A confidential introduction to published candidate catalogues** where the authors are
+4. **A confidential introduction to published candidate catalogues** where the authors are
    willing. We have audited Cerati (2026) and asked for a small subset of positions to verify
    independently; connections of that kind are worth more than compute.
 

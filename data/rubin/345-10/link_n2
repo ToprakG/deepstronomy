@@ -1,0 +1,56 @@
+{
+ "orbitsift": "0.1.0",
+ "tile": {
+  "id": "345-11",
+  "ra0": 345,
+  "ra1": 346,
+  "dec0": -11,
+  "dec1": -10,
+  "box": [
+   344.847,
+   346.153,
+   -11.15,
+   -9.85
+  ]
+ },
+ "box": [
+  344.847,
+  346.153,
+  -11.15,
+  -9.85
+ ],
+ "site": "W84",
+ "params": {
+  "dist_min": 30.0,
+  "dist_max": 150.0,
+  "dtmax": 40.0,
+  "nmin": 2,
+  "sig": 0.2,
+  "dmag": 1.0
+ },
+ "n_orphans": 1381,
+ "n_detections": 1381,
+ "nights": 9,
+ "seconds": 0.5,
+ "edge_links_dropped": 0,
+ "links": [],
+ "source": "rows",
+ "tables": {
+  "rows": "data/rubin/345-10/345-11.csv.gz",
+  "exposures": "data/rubin/345-10/exposures.csv"
+ },
+ "summary": {
+  "verdict": "no_links",
+  "region": "345-11",
+  "source": "rows",
+  "detections": 1381,
+  "nights": 9,
+  "n_links": 0,
+  "edge_links_dropped": 0,
+  "links": []
+ },
+ "inputs": {
+  "key": "eb306dcf94766046a168",
+  "orbitsift": "0.1.0"
+ }
+}

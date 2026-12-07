@@ -1,0 +1,18 @@
+{
+ "summary": {
+  "verdict": "no_rows",
+  "tile": "240-26",
+  "source": "fink",
+  "sources": 0,
+  "detections": 0,
+  "nights": 0,
+  "exposures": 0,
+  "rows": "data/rubin/probe240/240-26.csv.gz",
+  "exposure_table": "data/rubin/probe240/exposures.csv",
+  "site": "X05"
+ },
+ "inputs": {
+  "key": "382e169474d37cc824d8",
+  "orbitsift": "0.1.0"
+ }
+}
